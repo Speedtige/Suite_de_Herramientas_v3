@@ -1,0 +1,29 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Generador y Escáner QR v2
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 2
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Generador y Escáner QR v2?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Segunda versión, con mejoras de lectura.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Generador y Escáner QR v2 · 🔒 Modo Ético-Edition
+🎯 → Segunda versión, con mejoras de lectura.
+🔗 → github.com/Speedtige/Generador-y-Esc-ner-QR-v2
+📥 → No Cuenta Con *.exe
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

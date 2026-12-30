@@ -1,0 +1,128 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Image JSON Manager
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Image JSON Manager?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Este Soft-Ware fue diseñado para facilitar la administración,
+organización y almacenamiento de Imágenes en formato Base64 dentro
+de archivos JSON, desde una interfaz gráfica simple, intuitiva y práctica.
+
+⚙️ El funcionamiento del Programa es Directo:
+
+📄 El Usuario únicamente debe seleccionar los Archivos de Imagen
+o Directorios con los que desea trabajar y posteriormente indicar
+la acción que desea realizar (Importar a JSON o Extraer de JSON).
+
+⭐ El Soft-Ware permite trabajar con:
+
+✔ Archivos Individuales de Imagen
+✔ Múltiples Archivos de Imagen
+✔ Directorios Completos (solo imágenes)
+✔ Directorios con Sub-Contenido (recursivo)
+✔ Extracción Masiva de Imágenes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Nota Importante:
+
+➜ Este Soft-Ware trabaja completamente de forma Local.
+
+✔ No requiere conexión a Internet.
+✔ No utiliza Servicios Externos.
+✔ No transmite Información.
+✔ No realiza Sincronizaciones Remotas.
+
+💯% OFF-LINE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ Atajos del Teclado:
+
+📎 F1
+• Para mostrar información del software.
+
+📎 CTRL+K
+⌨️ Para mostrar los Atajos del Teclado.
+
+📎 ESC
+• Cierra inmediatamente el Soft-Ware.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Licencia:
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier persona
+que obtenga una copia de este software y de los archivos de
+documentación asociados, para utilizar el Software sin
+restricción, incluyendo sin limitación los derechos de uso,
+copia, modificación, fusión, publicación, distribución,
+sublicencia y/o venta de copias del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL",
+SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 De Caracter Gratuito, Portable,
+🎭 Open-Source, Didáctico y Free-Code.
+
+🛠️ Diseñado para Estudio,
+Aprendizaje y Administración de
+Imágenes en Archivos JSON.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Estructura del Archivo JSON:
+
+➜ {
+➜   "metadata": {
+➜     "nombre": "image_data.json",
+➜     "creado": "2026-01-15 10:30:00",
+➜     "total_imagenes": 25,
+➜     "version": "1.0"
+➜   },
+➜   "imagenes": [
+➜     {
+➜       "id": 1,
+➜       "nombre": "foto.png",
+➜       "formato": "png",
+➜       "tamaño_bytes": 45234,
+➜       "fecha_ingreso": "2026-01-15 10:30:00",
+➜       "data": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAA..."  // Base64
+➜     }
+➜   ]
+➜ }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+"Una Suite Compacta para Importar, Almacenar y Extraer 
+Imágenes en JSON Base64 desde una única ventana."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Image JSON Manager · 🔒 Modo Ético-Edition
+🎯 → Organiza metadatos de imágenes en JSON.
+🔗 → github.com/Speedtige/Image_JSON_Manager
+📥 → https://mega.nz/file/jxMBlRjI#zWvS_fAIPLHP9iaqh4SG2tT9jrbmK9u4cVj_YYNcyDI
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

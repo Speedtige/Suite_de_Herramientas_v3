@@ -1,0 +1,79 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Color Choiser
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Color Choiser?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 Tomado del Video de la Plataforma en la Pataforma de YouTube
+
+🔥 Creado con la Tecnologia de: Tkinter
+🌟 Desarrollado en: Python 3.8.3 (En este Ejemplo - Modificado)
+
+✨ Ejemplo sobre las Librerias: -|colorthief|- y otras Librerias
+
+• Con esta Magnifica libreria (colorthief), podremos Obtener una Lista de 10 Opciones para poder escoger
+  entre 10 Obciones en Colores, Tomadas desde una Imagen que sea de nuestra Preferencia, Pudiendo tener
+  Cualquier Dimención (Tamaño), o Formato de Imagen (*.Formato de Imagen)
+
+• Color Picker From Image es una aplicación de escritorio desarrollada en Python con
+  Tkinter que permite extraer automáticamente los colores dominantes de cualquier
+  imagen y obtener sus valores en formato hexadecimal para uso en diseño, desarrollo
+  web o proyectos gráficos.
+
+• La aplicación analiza una imagen seleccionada por el usuario y genera una paleta
+  de hasta 10 colores principales, mostrándolos visualmente junto con su código hexadecimal
+  correspondiente.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⭐ Características principales:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Selección de cualquier imagen desde el sistema Extracción automática de 10 colores dominantes
+  Visualización de la paleta de colores en tiempo real Mostrar valores de color en formato HEX
+  Copiar un color al portapapeles con un solo clic Vista previa de la imagen cargada dentro de la aplicación
+  Opción para abrir la imagen original en el visor del sistema Botón para limpiar y restaurar la aplicación
+  Interfaz gráfica simple y ligera.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⭐ Tecnologías utilizadas:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Python
+• Tkinter (interfaz gráfica)
+• Pillow (procesamiento de imágenes)
+• ColorThief (extracción de paletas de color)
+• AwesomeTkinter (mejoras visuales para la interfaz)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⭐ Uso del programa:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Selecciona una imagen desde tu computadora.  El programa analizará la imagen automáticamente.
+ Se generará una paleta con los colores principales.  Haz clic sobre el código HEX para copiarlo al portapapeles.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⭐ Aplicaciones:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Esta herramienta es útil para:
+
+→ Diseñadores gráficos
+→ Desarrolladores web
+→ Creación de paletas de color
+→ Identificación de colores en fotografías
+→ Inspiración para diseño visual
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

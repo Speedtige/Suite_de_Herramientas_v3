@@ -1,0 +1,135 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Emojis Python/PyQt5
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 2
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Emojis Python/PyQt5?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+EMOJIS - PYTHON-WHATSAPP
+Visor de Emojis Unicode con Interfaz Gráfica y Estilo MATRIX
+
+DESCRIPCIÓN GENERAL:
+
+Emojis - Python-WhatsApp es una aplicación de escritorio desarrollada en Python
+con PyQt5, diseñada para visualizar una colección de emojis Unicode mediante
+una interfaz gráfica sencilla, organizada y fácil de utilizar.
+
+La aplicación carga el contenido proporcionado por el módulo externo
+Unicode_Emojis.py, que contiene la colección de emojis generales, y lo presenta
+en un área de texto de solo lectura.
+
+Su interfaz incorpora una estética inspirada en el universo MATRIX, con fondos
+oscuros, tipografía monoespaciada y tonos verdes característicos. También permite
+cambiar la apariencia del área de texto a un estilo convencional, con fondo
+oscuro y texto claro.
+
+El programa ofrece opciones para recargar la colección de emojis, alternar entre
+los estilos visuales disponibles y cerrar la aplicación mediante el menú principal
+o los atajos de teclado definidos.
+
+CARACTERÍSTICAS PRINCIPALES:
+
+- Interfaz gráfica de escritorio desarrollada con PyQt5.
+- Ventana principal con un área de texto QTextEdit.
+- Visualización de emojis Unicode procedentes de un módulo externo.
+- Carga de la colección desde la variable emojis_generales.
+- Área de texto configurada en modo de solo lectura.
+- Diseño visual inspirado en el estilo MATRIX.
+- Fondo oscuro con texto verde y detalles en tonos cian.
+- Tipografía monoespaciada para una presentación uniforme del contenido.
+- Estilos QSS personalizados para la interfaz gráfica.
+- Barras de desplazamiento vertical y horizontal según sea necesario.
+- Menú principal con opciones para gestionar la aplicación.
+- Función para recargar la colección completa de emojis.
+- Alternancia entre el modo de texto convencional y el modo MATRIX.
+- Mensajes temporales en la barra de estado.
+- Atajos de teclado para acceder rápidamente a las funciones.
+- Centrado automático de la ventana en la pantalla.
+- Compatibilidad con iconos y recursos externos.
+- Administrador de rutas preparado para ejecución desde Python o mediante
+  aplicaciones empaquetadas con PyInstaller.
+
+FUNCIONES Y ATAJOS DE TECLADO:
+
+- Ctrl + R: recargar la colección de emojis.
+- Ctrl + N: cambiar el área de texto al estilo convencional.
+- Ctrl + M: volver a crear el área de texto con el estilo MATRIX.
+- ESC: cerrar la aplicación.
+
+MÓDULO EXTERNO DE EMOJIS:
+
+La aplicación utiliza el módulo Unicode_Emojis.py como fuente de datos.
+
+Este módulo proporciona la variable emojis_generales, cuyo contenido se carga
+en el área de texto de la ventana principal.
+
+La separación de los datos y la interfaz permite mantener la colección de emojis
+en un archivo independiente del código encargado de mostrarla.
+
+Para ejecutar la aplicación correctamente, el módulo Unicode_Emojis.py debe
+estar disponible en la ubicación desde la que Python pueda importarlo.
+
+INTERFAZ Y PRESENTACIÓN VISUAL:
+
+El programa incorpora dos estilos principales para el área de texto:
+
+1. MODO MATRIX:
+   Presenta un fondo oscuro, texto verde y bordes de color cian, con una
+   apariencia inspirada en interfaces de ciencia ficción y terminales digitales.
+
+2. MODO CONVENCIONAL:
+   Presenta un fondo gris oscuro, texto claro y bordes discretos, ofreciendo
+   una alternativa visual para consultar los emojis.
+
+La interfaz utiliza fuentes monoespaciadas, como Consolas y Courier New, para
+mantener una presentación uniforme y facilitar la lectura del contenido.
+
+TECNOLOGÍAS UTILIZADAS:
+
+- Python 3: lenguaje de programación principal.
+- PyQt5: creación de la interfaz gráfica de usuario.
+- QTextEdit: presentación del contenido de la colección de emojis.
+- QAction: definición de las opciones y acciones del menú.
+- QFont y QFontDatabase: configuración de la tipografía.
+- QIcon: administración del icono de la aplicación.
+- Qt: configuración de las propiedades del área de texto.
+- sys y os: administración del entorno de ejecución y las rutas de recursos.
+- Unicode: representación de caracteres y símbolos utilizados por los emojis.
+- PyInstaller: compatibilidad prevista para aplicaciones empaquetadas.
+
+APLICACIONES Y USOS:
+
+- Consulta visual de colecciones de emojis Unicode.
+- Referencia de emojis para conversaciones y mensajería.
+- Apoyo al redactar mensajes para WhatsApp y otras plataformas compatibles.
+- Exploración de símbolos y caracteres Unicode.
+- Consulta de colecciones organizadas en módulos de Python.
+- Aprendizaje práctico del desarrollo de interfaces gráficas con PyQt5.
+- Personalización de aplicaciones mediante hojas de estilo QSS.
+- Experimentación con diferentes presentaciones visuales para texto.
+
+DISTRIBUCIÓN Y FILOSOFÍA DEL PROYECTO:
+
+Emojis - Python-WhatsApp está concebido como una herramienta sencilla para
+consultar emojis desde una interfaz gráfica de escritorio.
+
+El proyecto busca facilitar el acceso visual a una colección de símbolos Unicode
+mediante herramientas de software desarrolladas con Python y PyQt5.
+
+Su distribución gratuita y abierta permite que otras personas puedan estudiar
+su funcionamiento, adaptarlo a sus necesidades y contribuir a su evolución,
+respetando las condiciones de la licencia que acompañe al proyecto.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

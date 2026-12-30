@@ -1,0 +1,190 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Q-PDF Visor
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+╔════════════════════════════════════════════════════
+║                    DESARROLLADO POR                
+║              👉 Cristian M. Veliz Cano ✔           
+║                      Versión: 2.2                  
+║                  Lenguaje: Python 3.8+             
+║                     Interfaz: PyQt5                
+║                      Licencia: MIT                 
+║                    DESARROLLADO POR                
+║                    DESARROLLADO POR                
+║     Tipo: Open-Source · Herramienta de escritorio  
+╚════════════════════════════════════════════════════
+
+📊 ESPECIFICACIONES TÉCNICAS
+
+📄 Motor PDF:          PyMuPDF (fitz)
+🖥 Framework GUI:      PyQt5
+🖼 Procesamiento:      Pillow
+🗜 Caché optimizado:   JPEG-XL (JXL)
+📦 Caché estándar:     PNG
+🐍 Lenguaje:           Python 3.x
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚡ FUNCIONALIDADES PRINCIPALES
+
+📚 Visor PDF
+
+   • Visualización de documentos PDF
+   • Renderizado de páginas mediante PyMuPDF
+   • Carga progresiva de páginas
+   • Procesamiento mediante hilo independiente
+   • Barra de progreso durante la extracción
+   • Navegación página por página
+
+🗂 MULTI-PES­­TAÑA
+
+   • Múltiples documentos PDF abiertos simultáneamente
+   • Cada PDF posee su propio visor independiente
+   • Creación de nuevas pestañas
+   • Cierre individual de pestañas
+   • Detección de archivos ya abiertos
+   • Apertura múltiple de documentos
+
+🖼 CACHÉ DE PÁGINAS
+
+   • Caché temporal de páginas renderizadas
+   • Formato PNG estándar
+   • Formato JPEG-XL (JXL) optimizado
+   • Selección PNG/JXL desde la interfaz
+   • JPEG-XL con compresión Lossless
+   • JPEG-XL con calidad configurable
+   • Decodificación JXL mediante Pillow
+
+🔍 ZOOM Y NAVEGACIÓN
+
+   • Zoom configurable
+   • Rango de zoom hasta 300%
+   • Ajuste automático a la ventana
+   • Zoom mediante botones
+   • Zoom mediante Ctrl + rueda del ratón
+   • Desplazamiento (Pan) mediante ratón
+   • Indicador visual del porcentaje de zoom
+
+🔄 ROTACIÓN
+
+   • Rotación 90° en sentido horario
+   • Rotación 90° en sentido antihorario
+   • Rotación mediante botones
+   • Rotación mediante teclado
+   • Soporte para rotación 0°, 90°, 180° y 270°
+
+
+📖 MODOS DE VISUALIZACIÓN
+
+   • Modo página individual
+   • Modo doble página
+   • Visualización de páginas lado a lado
+   • Cambio instantáneo entre modos
+
+
+🖼 PANEL DE MINIATURAS
+
+   • Vista lateral de páginas
+   • Miniaturas generadas automáticamente
+   • Navegación mediante selección de miniatura
+   • Resaltado de página actual
+   • Desplazamiento automático hacia la página seleccionada
+   • Panel mostrar / ocultar
+
+
+⛶ MODO PANTALLA COMPLETA
+
+   • Pantalla completa mediante F11
+   • Activación mediante doble clic
+   • Botón de salida de pantalla completa
+   • Restauración automática de la geometría original
+   • Ocultación temporal del panel lateral
+   • Indicador de ayuda temporal
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ ATAJOS DE TECLADO
+
+   Ctrl+O      →  Abrir PDF(s)
+   Ctrl+T      →  Nueva pestaña
+   Ctrl+W      →  Cerrar pestaña actual
+   Ctrl+Q      →  Cerrar aplicación
+   ESC         →  Cerrar aplicación
+   F11         →  Pantalla completa
+   ←           →  Página anterior / Rotar izquierda*
+   →           →  Página siguiente / Rotar derecha*
+   ↑           →  Aumentar zoom
+   ↓           →  Reducir zoom
+
+   * Los atajos de rotación están definidos directamente
+     sobre el visor de página.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📂 APERTURA DE ARCHIVOS
+
+   • Abrir mediante selector de archivos
+   • Abrir múltiples PDFs simultáneamente
+   • Drag & Drop de archivos PDF
+   • Apertura mediante argumentos de línea de comandos
+   • Detección automática de archivos PDF
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 INTERFAZ
+
+   Tema:             Dark / Modern
+   Framework:        PyQt5
+   Motor PDF:        PyMuPDF
+   Procesamiento:    Pillow
+   Caché:            PNG / JPEG-XL
+   Interfaz:         Multi-Pestaña
+   Panel:            Miniaturas laterales
+   Visualización:    Página simple / doble
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ PROCESAMIENTO
+
+   • Extracción de páginas mediante QThread
+   • Renderizado configurable de 72 a 300 DPI
+   • Procesamiento progresivo
+   • Caché temporal por documento
+   • Limpieza automática de archivos temporales
+   • Cancelación del proceso de extracción
+   • Manejo de errores durante la carga
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔐 PRIVACIDAD
+
+   ✔ Procesamiento local de documentos
+   ✔ No requiere conexión a Internet
+   ✔ No utiliza servicios externos
+   ✔ Archivos PDF procesados localmente
+   ✔ Caché almacenada temporalmente
+   ✔ Limpieza de caché al cerrar el documento
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 LICENCIA
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier persona que
+obtenga una copia de este software, para utilizarlo sin restricción,
+incluyendo los derechos de uso, copia, modificación y distribución.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 "Visualización PDF sin complicaciones." 📚
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

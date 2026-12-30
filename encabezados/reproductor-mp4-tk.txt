@@ -1,0 +1,45 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Reproductor MP4 Tk
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 20
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Reproductor MP4 Tk?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Interfaz Grafica Realizada Por: Israel Dryer
+
+Adaptado y Modificado En un 90% Por: Cristian M. Veliz C.
+Correo Electronico: "cristianvel2015mvc@gmail.com".
+Modified: 2021-04-07
+Adapted for ttkbootstrap from: https://github.com/israel-dryer/Mini-VLC-Player
+
+
+"Este Reproductor de Musica y Videos, Reproduce formatos 'MP3, MP4, MKV y AVI', 
+Esta Desarrollado en: "Python 3.8.3, pyInstaller 4.5", y enpaquetado con, "Setup Factory 9.5",
+Versión del Software: v.20, para Windows "x64".
+Fecha de Creación: "01/06/2,021"
+Este Software, Esta con un Treeview, para la Info sobre los Tracks Ingresados,\
+Teclas de Atajo en el Software: ESC: = Salir (cerrar app), Teclas CTRL+P: = Pause,
+CTRL+O: = Buscar Archivos (*.*), Solamente se podra escoger Un Solo Archivo, Sin agregarlo a La Lista de Reproducción,
+Solamente Pulsar Play y Listo,\
+Ahun esta en Desarrollo.")
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Reproductor MP4 Tk · 🔒 Modo Ético-Edition
+🎯 → Reproductor MP4 hecho con Tkinter.
+🔗 → github.com/Speedtige/Reproductor_MP4_v20_Tk
+📥 → https://mega.nz/file/KkEXWSBB#DywciVCNulp7pmQpO0jWnBMRRe8vTXmJD1LQ3k8i95c
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

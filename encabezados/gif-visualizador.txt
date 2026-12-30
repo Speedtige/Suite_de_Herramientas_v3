@@ -1,0 +1,53 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Q Conversor y Visualizador GIF
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Q Conversor y Visualizador GIF?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Crea GIFs animados desde secuencias de imágenes
+✅ Convierte imágenes individuales a GIF estático
+✅ Extrae frames de GIFs animados
+✅ Reproduce GIFs animados con controles
+✅ Convierte GIFs a PNG/JPG/BMP
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 FORMATOS SOPORTADOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Entrada:
+    • PNG, JPG, JPEG, BMP, TIFF, WEBP
+    
+Salida:
+    • GIF (Estático o Animado)
+    • PNG, JPG, BMP (extracción)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              🎮 CONTROLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⏸️ Pausar / ▶️ Reproducir
+🎚️ Velocidad de animación (ms)
+📂 Abrir GIF
+💾 Convertir a/desde GIF
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              ⌨️ TECLAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ F1  = Información
+⌨️ ESC = Cerrar
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

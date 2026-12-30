@@ -1,0 +1,113 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Ejemplo Tipo Spotify Web MP3
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Ejemplo Tipo Spotify Web MP3?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Descripción:
+Reproductor de música moderno basado en tecnologías web
+que permite reproducir archivos de audio directamente
+desde el navegador sin necesidad de instalar software.
+
+Diseñado con una interfaz visual elegante inspirada en
+reproductores modernos y con animación de vinilo.
+
+🆕 Logros recientes (Actualización v2.1):
+
+✔ Integración de carga de audio desde URLs (modo WEB)
+✔ Soporte para reproducción de archivos remotos (Cloud / enlaces directos)
+✔ Sistema híbrido LOCAL + WEB en la misma playlist
+✔ Prevención de duplicados en canciones externas
+✔ Gestión dinámica entre canciones precargadas y agregadas por el usuario
+
+Funciones principales:
+
+✔ Reproducción de música directamente en el navegador
+✔ Carga de múltiples archivos de audio desde el equipo
+✔ Carga de canciones desde URLs externas (MP3 online)
+✔ Arrastrar y soltar canciones (Drag & Drop)
+✔ Lista de reproducción dinámica
+✔ Control completo de reproducción (Play / Pause / Next / Prev)
+✔ Modo aleatorio (Shuffle)
+✔ Modo repetición (Canción / Lista)
+✔ Barra de progreso interactiva
+✔ Control de volumen con iconos dinámicos
+✔ Animación de disco de vinilo mientras reproduce
+✔ Colores dinámicos por cada pista
+✔ Visualización de tiempo actual y duración total
+✔ Eliminación de canciones individuales
+✔ Limpieza completa de la playlist
+✔ Guardado de configuración en LocalStorage
+✔ Tema claro / oscuro
+✔ Soporte de atajos de teclado
+✔ Notificaciones tipo Toast
+✔ Soporte para Drag & Drop de archivos
+✔ Preparado para uso Offline con Service Worker
+
+Formatos de audio soportados (según navegador):
+
+✔ MP3 		✔ WAV 		✔ OGG 		✔ AAC
+✔ M4A 		✔ FLAC (dependiendo del navegador)
+
+Atajos de teclado:
+
+SPACE  → Play / Pause
+←      → Canción anterior
+→      → Canción siguiente
+↑      → Subir volumen
+↓      → Bajar volumen
+M      → Silenciar
+S      → Activar / Desactivar Shuffle
+R      → Cambiar modo repetición
+L      → Mostrar / Ocultar playlist
+
+Tecnologías utilizadas:
+
+HTML5
+CSS3
+JavaScript (ES6+)
+Web Audio / HTML5 Audio API
+LocalStorage
+Drag & Drop API
+Service Worker (opcional)
+
+Modo de ejecución:
+
+Aplicación completamente local que funciona en:
+
+✔ Google Chrome
+✔ Microsoft Edge
+✔ Mozilla Firefox
+✔ Navegadores modernos compatibles con HTML5
+
+Licencia:
+
+Uso educativo y personal.
+
+Desarrollado por:
+Cristian M. Veliz Cano
+
+👉 https://cloudinary.com
+👉 https://www.pcloud.com/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Ejemplo Tipo Spotify Web MP3 · 🔒 Modo Ético-Edition
+🎯 → Maqueta de reproductor web tipo Spotify.
+🔗 → github.com/Speedtige/Ejemplo-Tipo-Spotify-Rep.-Web-MP3
+📥 → https://speedtige.github.io/MusicFlow/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

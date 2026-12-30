@@ -1,0 +1,136 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Delineador PRO
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 2026
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Delineador PRO?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DELINEADOR PRO v2026 – Procesamiento y Delineado de Contornos en Imágenes
+
+DESCRIPCIÓN GENERAL:
+
+Delineador PRO v2026 es una aplicación de escritorio desarrollada en Python con
+PyQt5, diseñada para delinear los contornos de imágenes digitales, tanto dibujos
+como fotografías y otros tipos de imágenes que puedan procesarse mediante OpenCV.
+
+La aplicación dispone de una interfaz gráfica sencilla e intuitiva que permite
+cargar una imagen desde el equipo, visualizarla, aplicar un proceso de detección
+y delineado de bordes y guardar el resultado en un archivo independiente.
+
+El procesamiento utiliza técnicas de visión artificial para transformar la imagen
+original en una representación monocromática de sus contornos, facilitando su
+utilización como referencia visual para dibujo, ilustración y otras actividades
+creativas.
+
+CARACTERÍSTICAS PRINCIPALES:
+
+- Interfaz gráfica de escritorio desarrollada con PyQt5.
+- Visor integrado para mostrar imágenes dentro de la aplicación.
+- Carga de imágenes desde el sistema de archivos.
+- Compatibilidad de entrada con imágenes PNG, JPG, JPEG y BMP.
+- Procesamiento de fotografías, dibujos e imágenes digitales.
+- Conversión de la imagen original a escala de grises.
+- Aplicación de desenfoque gaussiano para suavizar la imagen.
+- Detección de bordes mediante el algoritmo Canny.
+- Dilatación de los bordes mediante operaciones morfológicas.
+- Aplicación de un filtro de mediana para el procesamiento de los contornos.
+- Inversión de los valores de intensidad para obtener contornos oscuros sobre
+  un fondo claro.
+- Conservación de las dimensiones originales de la imagen procesada.
+- Vista previa del resultado directamente en la interfaz.
+- Guardado del resultado en formatos PNG, JPG o BMP.
+- Apertura de la imagen mostrada mediante el visor predeterminado del sistema.
+- Botón para actualizar y limpiar el contenido del visor.
+- Mensajes de información y advertencia mediante cuadros de diálogo.
+- Centrado automático de la ventana en la pantalla.
+- Compatibilidad con recursos externos, como iconos e imágenes de fondo.
+- Preparación para gestionar rutas de recursos en aplicaciones empaquetadas
+  mediante PyInstaller.
+- Compatibilidad con opciones de escalado de alta resolución de PyQt5.
+
+TECNOLOGÍAS UTILIZADAS:
+
+- Python 3: lenguaje de programación principal.
+- PyQt5: desarrollo de la interfaz gráfica.
+- OpenCV (cv2): procesamiento digital de imágenes y detección de bordes.
+- NumPy: creación y manipulación de matrices para operaciones de imagen.
+- QPixmap y QImage: visualización de imágenes en la interfaz.
+- QFileDialog: selección de imágenes y ubicación de los archivos de salida.
+- QMessageBox: presentación de avisos, errores y confirmaciones.
+- PyInstaller: compatibilidad con la administración de recursos de aplicaciones
+  empaquetadas.
+
+ALGORITMO DE PROCESAMIENTO:
+
+1. CARGA DE IMAGEN:
+   El usuario selecciona una imagen desde el equipo.
+
+2. CONVERSIÓN A ESCALA DE GRISES:
+   La imagen se transforma a una representación monocromática para facilitar
+   la detección de los bordes.
+
+3. SUAVIZADO:
+   Se aplica un filtro gaussiano para reducir detalles y variaciones que puedan
+   interferir en la detección de contornos.
+
+4. DETECCIÓN DE BORDES:
+   Se utiliza el algoritmo Canny con umbrales de 40 y 120.
+
+5. REALCE DE CONTORNOS:
+   Se aplica una operación de dilatación para reforzar los bordes detectados.
+
+6. FILTRADO:
+   Se utiliza un filtro de mediana para suavizar el resultado de los contornos.
+
+7. INVERSIÓN:
+   Se invierten los valores de intensidad para obtener una imagen con fondo claro
+   y contornos oscuros.
+
+8. REDIMENSIONAMIENTO:
+   Se conservan las dimensiones originales de la imagen procesada.
+
+9. GUARDADO Y VISUALIZACIÓN:
+   El resultado se guarda en el formato seleccionado y se muestra en el visor
+   de la aplicación.
+
+APLICACIONES Y USOS:
+
+- Creación de referencias para dibujo artístico.
+- Delineado de fotografías y retratos.
+- Obtención de contornos de objetos.
+- Preparación de imágenes para ilustración y pintura.
+- Creación de bocetos monocromáticos.
+- Elaboración de referencias visuales para actividades creativas.
+- Exploración de técnicas básicas de procesamiento digital de imágenes.
+- Aprendizaje práctico de visión artificial con Python y OpenCV.
+
+FILOSOFÍA DEL PROYECTO:
+
+Delineador PRO v2026 nace como una herramienta de procesamiento visual orientada
+a facilitar la transformación de imágenes en delineados de contornos mediante
+una interfaz gráfica accesible.
+
+Su enfoque busca ofrecer una solución sencilla para experimentar con imágenes,
+explorar técnicas de visión artificial y aprovechar herramientas de software
+libre para fines educativos, creativos y personales.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Delineador PRO · 🔒 Modo Ético-Edition
+🎯 → Dibuja y delinea sobre imágenes.
+🔗 → github.com/Speedtige/Delineador-PRO-v2026
+📥 → https://mega.nz/file/jss12RiC#_N0P90HhkGCFf8c8D8fW9sdcYGOU__mvCqeHKt5G9lU
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

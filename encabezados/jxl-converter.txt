@@ -1,0 +1,200 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Q-JXL Image Converter
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Q-JXL Image Converter?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Este Software ha sido desarrollado como una
+herramienta sencilla, minimalista y práctica para
+trabajar con imágenes en formato JPEG-XL (.JXL).
+
+El programa permite visualizar imágenes y realizar
+conversiones entre JPEG-XL y diferentes formatos
+de imagen convencionales.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 FORMATOS COMPATIBLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El Software permite ingresar imágenes en los
+siguientes formatos:
+
+    • PNG
+    • JPG
+    • JPEG
+    • BMP
+    • TIFF
+    • WEBP
+    • GIF
+    • JXL / JPEG-XL
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ➡️ CONVERSIÓN HACIA JXL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El Software permite convertir una imagen cargada
+a formato JPEG-XL (.JXL).
+
+Formatos de entrada:
+
+    • PNG
+    • JPG
+    • JPEG
+    • BMP
+    • TIFF
+    • WEBP
+    • GIF
+
+La conversión hacia JPEG-XL se realiza utilizando
+compresión LOSSLESS (sin pérdida).
+
+Esto permite conservar los datos de imagen sin
+aplicar una pérdida de calidad intencional durante
+la conversión.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ⬅️ CONVERSIÓN DESDE JXL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Las imágenes JPEG-XL (.JXL) pueden ser abiertas
+y posteriormente convertidas a:
+
+    • PNG
+    • JPEG / JPG
+    • BMP
+    • TIFF
+
+El usuario puede seleccionar el formato de salida
+desde el cuadro de diálogo de guardado.
+
+┌─────────────────────────────────────────────────────────┐
+│  Usuario presiona "JXL → PNG/JPG"                       │
+└────────────────┬────────────────────────────────────────┘
+                 │
+    ┌────────────▼────────────┐
+    │ ¿Hay JXL cargado?       │
+    └────────────┬────────────┘
+         Sí │          │ No
+           ▼          ▼
+    ┌──────────┐   ┌────────────────────┐
+    │ Modo     │   │ Selector múltiple  │
+    │ Single   │   │ de archivos .jxl   │
+    └──────────┘   └────────┬───────────┘
+                            │
+                   ┌────────▼──────────┐
+                   │ Selector formato  │
+                   │ (PNG/JPG/BMP/TIFF)│
+                   └────────┬──────────┘
+                            │
+                   ┌────────▼────────┐
+                   │ Selector carpeta│
+                   │ de salida       │
+                   └────────┬────────┘
+                            │
+                   ┌────────▼────────┐
+                   │ QThread Worker  │
+                   │ + ProgressDialog│
+                   │ "X de XX"       │
+                   └─────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       🖼️ VISUALIZADOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El Software incorpora un visor integrado que permite
+mostrar la imagen cargada directamente dentro de la
+ventana principal.
+
+En el caso de JPEG-XL, el archivo es decodificado
+mediante el módulo especializado:
+
+    pillow_jxl
+
+Los datos de imagen JPEG-XL son convertidos en una
+imagen compatible con Pillow y posteriormente son
+enviados al sistema gráfico de Qt para su
+visualización.
+
+El proceso de visualización se realiza en memoria,
+sin necesidad de crear un archivo PNG temporal.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🔧 MOTOR DE PROCESAMIENTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El procesamiento de imágenes se realiza mediante:
+
+    • Python
+    • Pillow
+    • pillow-jxl
+    • PyQt5
+
+Pillow se utiliza para trabajar con los formatos
+de imagen convencionales.
+
+JPEG-XL utiliza el Decoder proporcionado por
+pillow_jxl para realizar la decodificación del
+formato JXL.
+
+La imagen resultante es posteriormente transformada
+para ser mostrada mediante QImage y QPixmap.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📐 INFORMACIÓN DE IMAGEN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Al cargar una imagen, el Software muestra
+información básica sobre ella:
+
+    • Ancho de la imagen
+    • Alto de la imagen
+    • Modo de color
+    • Formato de imagen
+
+Ejemplo:
+
+    📐 1280 × 1024 px
+    🎨 Modo: RGB
+    📦 Formato: JXL
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        📌 LICENCIA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier
+persona que obtenga una copia de este software y de
+los archivos de documentación asociados, para utilizar
+el Software sin restricción, incluyendo sin limitación
+los derechos de uso, copia, modificación, fusión,
+publicación, distribución, sublicencia y/o venta de
+copias del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL",
+SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+              🖼️ JXL Image Converter 🖼️
+
+      Una herramienta sencilla para trabajar
+             con imágenes JPEG-XL.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,65 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Editor de Vídeo PyQt5
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Editor de Vídeo PyQt5?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+moviepy: Editar vídeo con Python
+Seguramente alguna vez habrás editado un vídeo usando una aplicación como Vegas,
+After Effects o Premiere, pero ¿y si te digo que también se puede editar vídeo con
+Python?. La librería moviepy nos permite cortar, unir, rotar y mucho más. Se trata
+de un paquete open source para Python, y que por supuesto es compatible con Linux,
+macOS y Windows. A continuación te enseño sus posibilidades, a manera de Ejemplo.
+Lo primero de todo, deberás instalar el paquete. Si ya tienes pip
+instalado, llama el siguiente comando en el terminal,  pip install moviepy.
+
+Vale, ya tenemos el paquete instalado, empecemos a usarlo. La mayoría de funcionalidades
+de moviepy, giran en torno a la clase VideoFileClip y AudioFileClip. La primera permite
+trabajar con vídeo y la segunda con audio.
+Importa el paquete.
+
+from moviepy.editor import *
+#Abre un video que tengas
+video = VideoFileClip("video_ejemplo.mp4")
+Una vez hemos abierto el vídeo, ya lo tenemos en video almacenado y podemos
+empezar a hacer cosas con el. A continuación te enseño.
+Rotar vídeo:
+Si llamamos al método rotate() y le pasamos un número como entrada con los grados
+que queremos rotar el vídeo, nos devolverá un VideoFileClip rotado. Si queremos
+guardar el vídeo tan solo hay que llamar a write_videofile() y decirle el nombre que queremos,
+Super Simple, Verdad?...
+
+'Este Soft esta Desarrollado, muy Minimalista,
+Pero, esta enfocado a Editar Videos, y con este Soft, podremos:
+1) Ver en tiempo Real, el Video a ser tratado, como Ver como quedo ya Tradado.
+2) En el Btn. Play, Podremos: -Darle Play y Puse.
+3) En el Btn. Recortar Innicio, Podremos: -Recortarle el Innicio, el tiempo que deseemos por medio de la barrita de Trancición del tiempo del Video.
+4) En el Btn. Recortar Final, Podremos: -Recortarle el Final, el tiempo que deseemos por medio de la barrita de Trancición del tiempo del Video.
+5) En el Btn. Unir Videos, Podremos: -Unir Videos (Concatenar | Fusionar), la cantidad que deseemos.
+6) En el Btn. de Converted To MP3||WAV, Podremos: -Comvertir de MP4 a MP3, WAV, u otros.
+7) Con la Opción, en el Menú, Converted To MP4, Podremos: -Conver Videos de distintos Formatos a: -|- MP4, AVI, MOV, WMV, OGV,WEBM.
+8) Con el Submenú Sonido, Podremos: -Agregar o Quitar Sonido a cualquier Video.
+9) Con el Submenú Video Brillo, Podremos: -Ajustar el Vrillo en --Poco, Medio, Alto Brillo--
+10) Con el Submenú Efecto Colores, Podremos: -Dar el efecto, de Vición Nocturna, Vición Calorifica Etc. Etc. Etc. (6-EFECTOS)
+11) Con el Submenú Marca de Agua, Podremos: -Colocar cualquier Imagen como marca de Agua, en 9 pociciónes Distintas.
+12) Con el Submenú Correccion de Color, Podremos: -Bien este Submenú, es solamente por si el Video esta Demaciado Obscuro, y lo queremos aclarar un poco.
+13) Con el Submenú Resolucion de Video, Podremos: -Cambiar la Resolución del Video es decir, que si el Video es 360sd (La más pequeña), podremos Cambiarla hasta 8K
+14) Con el Submenú de Rotación de Video, Podremos: -Rotar el Video a Nuestra Necesidad.
+15) Con el Submenú de Crear Video de Imagenes, Podremos: -Bien como su nombre lo indica, podremmos crear un Video, a partir de Imagenes, no importando la Cantidad de Img´s.
+16) Con el Submenú de Multiplexar Videos?, Podremos: -Multiplexar Varios Videos de 1n Video a 6 Videos y no más.
+17) Con la Opción, en el Menú, Mensaje de Bienvenida, Veremos: -El Mensajito del Innicio.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

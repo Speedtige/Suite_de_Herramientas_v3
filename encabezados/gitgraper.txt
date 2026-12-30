@@ -1,0 +1,69 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 GitGraper
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.3
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES GitGraper v1.3?
+              🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Publicador gráfico que crea el repositorio
+en GitHub, genera README.md y .gitignore,
+e inicializa y sube tu proyecto con Git.
+
+Corre en un hilo secundario: la ventana
+no se congela aunque subas 500 MB+.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+             🔒 INSTANCIA ÚNICA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+No se abren dos ventanas ni dos consolas:
+un candado QLockFile lo impide.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              ⌨️ TECLAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ F1  = Información
+⌨️ ESC = Cerrar
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GitGraper ·Modo Ético-Edition/
+├── main.py                     ← punto de entrada (bloqueo de instancia única)
+├── README.md
+└── GitGraper/
+    ├── __init__.py
+    ├── estilo.py               ← hoja QSS cyberpunk pro
+    ├── secciones.py            ← widget de panel plegable (acordeón)
+    ├── github_api.py           ← API REST de GitHub con urllib (puro, sin dependencias)
+    ├── constructor.py          ← lógica pura: valida y arma los comandos git
+    ├── publicador.py           ← hilo de trabajo (API + git sin congelar la UI)
+    ├── dialogo_config.py       ← cuadro de diálogo de configuración
+    ├── dialogo_repos.py        ← cuadro de diálogo de configuración
+    └── ventana.py              ← ventana principal (publicar + consola)
+    
+GitGraper - Maestro Pro Edition
+Punto de entrada. Garantiza INSTANCIA ÚNICA (el soft no se re-abre).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📌 → GitGraper · 🔒 Modo Ético-Edition
+🎯 → Publicador masivo de proyectos a GitHub
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+             
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,51 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 TETRIS Web Móvil
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES TETRIS Web Móvil?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+* JUEGO DE TETRIS - VERSIÓN 0.1                                                             *
+* Desarrollado Por: Cristian M. Veliz Cano                                                  *
+* Versión del Soft: Web V-01                                                                *
+* Nombre del Soft: Tetris  2026                                                             *
+*                                                                                           *
+* Descripción:                                                                              *
+* Implementación clásica del juego Tetris con interfaz, controles fluidos.                  *
+* Incluye sistema de puntuación, niveles progresivos y efectos visuales.                    *
+*                                                                                           *
+* Características principales:                                                              *
+* - 7 tetrominós clásicos (I, O, T, S, Z, J, L)                                             *
+* - Sistema de rotación con wall kick                                                       *
+* - Modo de juego individual con puntuación alta                                            *
+* - Interfaz responsive y controles personalizables                                         *
+* - Solo Moviles - No es Compatible con PC                                                  *
+* - Diseño y experiencia de usuario están optimizados exclusivamente para pantallas móviles *
+*                                                                                           *
+* Licencia: MIT License                                                                     *
+*                                                                                           *
+* Este software es distribuido "tal como está", sin garantía de ningún tipo.                *
+* El desarrollador no se hace responsable de posibles daños derivados de su uso.            *
+*                                                                                           *
+* Your site is live at https://speedtige.github.io/TETRIS-WEB-MOVIL/                        *
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → TETRIS Web Móvil · 🔒 Modo Ético-Edition
+🎯 → Tetris jugable en el navegador.
+🔗 → github.com/Speedtige/TETRIS-WEB-MOVIL
+📥 → https://mega.nz/file/bksFQZ6L#mm5BXZkifwSjKmp4BMww4LQC3-K2Qa6o_uTpaKns3vc
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

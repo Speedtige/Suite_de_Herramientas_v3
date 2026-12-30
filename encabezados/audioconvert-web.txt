@@ -1,0 +1,98 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 AudioConvert Web
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: Cristian M. Veliz Cano
+Versión: Web V-01 (Client-Side Edition)
+Fecha de Inicio: 2026
+Contacto: cristianvel2015mvc@gmail.com
+GitHub: https://github.com/Speedtige
+
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚙️ ¿QUÉ ES?: AUDIOCONVERT WEB - CONVERTIDOR MP4 A MP3
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ DESCRIPCIÓN DEL SOFTWARE:
+
+ AudioConvert Web es una aplicación web ligera que permite convertir
+ archivos de video (MP4 y otros formatos compatibles) a audio MP3
+ directamente desde el navegador, sin necesidad de servidores externos
+ ni instalación de software adicional.
+
+ Todo el procesamiento se realiza del lado del cliente (Client-Side),
+ garantizando privacidad, seguridad y compatibilidad con plataformas
+ estáticas como GitHub Pages.
+
+------------------------------------
+ CARACTERÍSTICAS PRINCIPALES:
+
+ 🔹 Conversión Local:
+     - Procesamiento 100% en el navegador.
+     - No se envían archivos a servidores externos.
+     - Compatible con múltiples archivos simultáneamente.
+
+ 🔹 Soporte Multiformato:
+     - MP4, WebM, OGG y otros formatos compatibles con el navegador.
+     - Conversión a MP3 en distintas calidades (128–320 kbps).
+
+ 🔹 Descarga Automática:
+     - Generación dinámica de archivos MP3.
+     - Descarga directa tras la conversión.
+     - Liberación automática de memoria (ObjectURL revoke).
+
+ 🔹 Interfaz Moderna:
+     - Diseño limpio y minimalista.
+     - Modo Día / Noche dinámico.
+     - Responsive (adaptable a móviles y escritorio).
+     - Drag & Drop para carga rápida.
+
+------------------------------------
+ TECNOLOGÍAS UTILIZADAS:
+
+ - Frontend:
+     • HTML5
+     • CSS3 (Flexbox + Variables CSS + Responsive Design)
+     • JavaScript (ES6+)
+
+ - APIs del Navegador:
+     • AudioContext API (decodificación de audio)
+     • Blob & URL.createObjectURL
+     • File API
+     • Drag & Drop API
+
+ - Librerías Externas:
+     • lame.js (Codificación MP3 en el navegador)
+
+ - Despliegue:
+     • Compatible con GitHub Pages
+     • Compatible con cualquier hosting estático HTTPS
+
+------------------------------------
+ REQUISITOS TÉCNICOS:
+
+ - Navegador moderno compatible con:
+     • ES6+
+     • Web Audio API
+ - Memoria suficiente para procesar archivos grandes
+ - Recomendado: ejecución en entorno HTTPS
+
+------------------------------------
+ NOTAS IMPORTANTES:
+
+ - No requiere base de datos.
+ - No requiere backend.
+ - No almacena información del usuario.
+ - El rendimiento depende del hardware del dispositivo.
+ - Archivos muy grandes pueden consumir alta memoria RAM.
+ - Todo el procesamiento se realiza localmente.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

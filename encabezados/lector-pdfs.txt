@@ -1,0 +1,38 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Lector de PDFs
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Lector de PDFs?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Este es un lector de PDFs moderno, rápido y funcional, diseñado para la web y optimizado para una 
+experiencia de usuario superior en 2026.
+Con este software podremos:
+                
+Cargar y visualizar archivos PDF directamente desde el navegador.
+Navegar entre las páginas del documento.
+Buscar palabras o frases específicas dentro del PDF.
+Cambiar entre un tema visual claro y oscuro.
+Disfrutar de un diseño que se adapta a tu ordenador o a tu móvil.
+E intercambiar de archivos PDF, Limpiamos, y Listo, podremos cambiar, a Otro Archivo PDF.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Lector de PDFs · 🔒 Modo Ético-Edition
+🎯 → Lee y extrae contenido de archivos PDF.
+🔗 → github.com/Speedtige/Lectorr-Para-PDF-s
+📥 → https://speedtige.github.io/Lectorr-Para-PDF-s/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

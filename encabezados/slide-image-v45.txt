@@ -1,0 +1,176 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Slide Image E.X. v4.5
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Nombre del Soft: ✨ Slide Image Viewer ✨
+Versión del Soft: 👉 V-03 (E.X._v4.5)
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+✨ Visor Universal de Imágenes Multi-Formato ✨
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES ✨ Slide Image Viewer ✨?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Este Soft-Ware fue diseñado para facilitar la visualización,
+navegación y gestión de imágenes desde múltiples fuentes de datos
+en una interfaz gráfica limpia, minimalista y altamente funcional.
+
+⚙️ El funcionamiento del Programa es Directo:
+
+📄 El Usuario puede cargar imágenes desde archivos locales,
+bases de datos SQLite BLOB, recursos QRC compilados de PyQt,
+o archivos JSON con datos Base64, todo desde una única ventana.
+
+⭐ El Soft-Ware permite trabajar con:
+
+✔ Archivos Individuales de Imagen (Drag & Drop soportado)
+✔ Directorios Completos (incluyendo subcarpetas recursivas)
+✔ Bases de Datos SQLite (detección automática de tablas BLOB)
+✔ Recursos QRC de PyQt (resources_rc.py + .qrc sin extraer)
+✔ Archivos JSON (Base64, URLs remotas o rutas locales)
+✔ Slideshow automático con temporizador configurable (5s)
+✔ Navegación intuitiva (teclado, botones y rueda del mouse)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Nota Importante:
+
+➜ Este Soft-Ware trabaja completamente de forma Local.
+
+✔ No requiere conexión a Internet (excepto para URLs en JSON).
+✔ No utiliza Servicios Externos obligatorios.
+✔ No transmite Información.
+✔ No realiza Sincronizaciones Remotas.
+
+💯% OFF-LINE para todas las funciones principales.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ Atajos del Teclado:
+
+📎 F1
+• Para mostrar información del software.
+
+📎 CTRL+I
+• Cargar archivos de imagen individuales.
+
+📎 CTRL+C
+• Cargar imágenes desde una carpeta.
+
+📎 CTRL+D
+• Cargar imágenes desde directorio (recursivo).
+
+📎 CTRL+B
+• Cargar imágenes desde Base de Datos SQLite BLOB.
+
+📎 CTRL+R
+• Explorar y cargar recursos QRC de PyQt5/6.
+
+📎 CTRL+J
+• Cargar imágenes desde archivo JSON (Base64/URLs).
+
+📎 CTRL+C (sobre imagen)
+• Copiar la imagen actual al portapapeles.
+
+📎 ← → (Flechas)
+• Navegar entre imágenes (anterior/siguiente).
+
+📎 Rueda del Mouse
+• Navegación rápida (arriba=anterior, abajo=siguiente).
+
+📎 Click Mouse / Espacio
+• Pausar/Reanudar el slideshow automático.
+
+📎 ESC
+• Cierra inmediatamente el Soft-Ware.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Licencia:
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier persona
+que obtenga una copia de este software y de los archivos de
+documentación asociados, para utilizar el Software sin
+restricción, incluyendo sin limitación los derechos de uso,
+copia, modificación, fusión, publicación, distribución,
+sublicencia y/o venta de copias del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL",
+SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 De Caracter Gratuito, Portable,
+🎭 Open-Source, Didáctico y Free-Code.
+
+🛠️ Diseñado para Visualización Rápida,
+Desarrollo de Software, Testing de Recursos
+y Administración de Assets Gráficos.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Estructura Interna de Datos:
+
+➜ Tupla de Imagen: (tipo, nombre, datos)
+➜ • tipo: 'file' | 'blob' | 'qrc' | 'json'
+➜ • nombre: str (nombre de archivo para mostrar)
+➜ • datos: str (ruta) | bytes (BLOB) | str (recurso Qt)
+
+➜ Sistema de Renderizado Unificado:
+➜ • Soporte QPixmap nativo de Qt
+➜ • Escalado automático manteniendo aspecto
+➜ • Cacheo en memoria de pixmaps actuales
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+"Un Visor Universal que une Archivos Locales, Bases de Datos,
+Recursos Compilados y JSON en una sola ventana fluida."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 class ImageSlider:
+   ├── def initUI(self)...
+   ├── def load_from_blob(self)...
+   ├── def load_from_qrc(self)...
+   ├── def load_from_database(self)...
+   ├── def load_from_qrc_list(self)...
+   ├── def update_image(self)...
+   ├── def next_image(self)...
+   ├── def previous_image(self)...
+   ├── def add_images(self)...
+   ├── def add_images_carpeta(self)...
+   ├── def add_images_directorys(self)...
+   ├── def In_Im_Extern_Path(self)...
+   ├── def create_context_menu(self)...
+   ├── def prompt_load_database(self)...
+   ├── 
+   ├── def prompt_load_qrc(self):
+   │     """Explorador de QRC..."""
+   │     # ... código completo ...
+   │
+   └── def dragEnterEvent(self)...
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Slide Image E.X. v4.5 · 🔒 Modo Ético-Edition
+🎯 → Pases de imágenes con transiciones.
+🔗 → github.com/Speedtige/Slide_Image-E.X._v4.5-
+📥 → https://mega.nz/file/blUzTbCL#wKzzycnLwcLQ9LssR6sumWGEf2gIj8z_cdq7E81ioSY
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,45 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Slider Móvil HTML
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Slider Móvil HTML?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ Descripción:
+ Aplicación Open-Source desarrollada con tecnologías web
+ (HTML5, CSS y JavaScript) para la visualización de
+ imágenes locales en modo slider, sin necesidad de
+ conexión a Internet.
+
+ Permite cargar imágenes desde cualquier directorio,
+ gestionar una playlist visual, activar modo automático,
+ modo aleatorio (shuffle), pantalla completa, temas
+ claro/oscuro y control completo desde una interfaz
+ moderna y ligera.
+
+ Diseñado para funcionar de manera portable y ser
+ integrado con Python mediante PyWebView o PyInstaller.
+
+ Este software puede ser utilizado, modificado y
+ redistribuido bajo los términos de la Licencia MIT.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Slider Móvil HTML · 🔒 Modo Ético-Edition
+🎯 → Carrusel táctil listo para incrustar.
+🔗 → github.com/Speedtige/Slider-Movil-HTML
+📥 → https://mega.nz/file/fhF2nIaR#J9dSiVJTRhg5w_4KNQ06RNy5PEI7VezJsvVn5D0hM9g
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,33 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Visor de Templates
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 5
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Visor de Templates?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+→ 🔥 Visor de Imágenes Múltiple - MÓDULO PARA SISTEMA DE VIGILANCIA 🔥
+     → Versión: v-05
+     → Framework: PyQt5
+     → Integración: Sistema_de_Vigilancia_Profesional_v5.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Visor de Templates · 🔒 Modo Ético-Edition
+🎯 → Previsualiza plantillas antes de reutilizarlas.
+🔗 → github.com/Speedtige/Visor_Templetes_5
+📥 → https://mega.nz/file/TpMQDARB#JVIKriSSwUD_JKYaW8XtYxjqodutvb1fQAdPtlzVNFw
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

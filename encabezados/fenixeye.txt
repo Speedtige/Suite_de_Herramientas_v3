@@ -1,0 +1,77 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 FenixEye APK Builder
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+╔━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+║  ☠️  FENIX EYE APK BUILDER SUITE v1.0  ☠️                                      
+╠━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+║  Desarrollado por: 👉 Cristian M. Veliz Cano ✔       
+║  Versión: V-01                                                                 
+║  Propósito: Automatización de Builds Gradle para Android 
+║  Lenguaje: Python 3.8+
+║  Interfaz: PyQt5
+║  Licencia: MIT
+║  Tipo: Open-Source · Herramienta de escritorio
+╠━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+║  ✨ Compila APKs desde interfaz gráfica sin tocar consola ✨                   
+╚━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES FenixEye APK Builder?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ Funcionalidades:
+    📂 Selección de proyecto Android
+    🧹 Clean (Limpiar build anterior)
+    🔨 Build Debug (compilar APK de prueba)
+    🔥 Build Release (compilar APK final)
+    📱 Install ADB (instalar en dispositivo conectado)
+    📊 Logs en tiempo real del proceso Gradle
+    🔍 Detección automática de dispositivos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ Atajos del Teclado:
+
+📎 F1  → Información del software
+📎 F11 → Está información
+📎 Ctrl+K → Atajos de teclado
+📎 Ctrl+O → Seleccionar proyecto
+📎 Ctrl+L → Limpiar (Clean)
+📎 Ctrl+D → Build Debug
+📎 Ctrl+R → Build Release
+📎 Ctrl+I → Install APK (ADB)
+📎 ESC → Cerrar aplicación
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Requisitos:
+    ✔ Windows 10/11 (W7, Solo si Está Debidamente Configurada)
+    ✔ Python 3.8+ --- (Solo si se ejecuta desde Codigo Fuente)
+    ✔ PyQt5 instalado (Solo si se ejecuta desde Codigo Fuente)
+    ✔ Android SDK/Gradle configurado
+    ✔ Variables de entorno: JAVA_HOME, ANDROID_HOME
+
+╔━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+║  ☠️  FENIX EYE APK BUILDER v1.0  ☠️                              
+╠━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+║                                                                  
+║  Compila proyectos Android que usen Gradle como sistema de build.
+║                                                                  
+║  Compatible con:                                                 
+║    • Proyectos Android Studio                                    
+║    • Proyectos con build.gradle (Groovy)                         
+║    • Proyectos con build.gradle.kts (Kotlin DSL)                 
+║    • Cualquier estructura de carpetas válida para Gradle         
+║                                                                  
+║  REQUISITO OBLIGATORIO:                                          
+║    El proyecto debe contener el archivo gradlew.bat              
+║    en su carpeta raíz.                                           
+║                                                                  
+╚━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+             
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

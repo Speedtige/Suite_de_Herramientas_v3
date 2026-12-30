@@ -1,0 +1,79 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Dibujo Artístico ASCII
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ⚙️ ¿QUÉ ES 🎨 ASCII Art Generator - PyQt5 Edition?
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Versión:
+V-07
+
+Licencia:
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier persona
+que obtenga una copia de este software y de los archivos de
+documentación asociados, para utilizar el Software sin
+restricción, incluyendo sin limitación los derechos de uso,
+copia, modificación, fusión, publicación, distribución,
+sublicencia y/o venta de copias del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL",
+SIN GARANTÍA DE NINGÚN TIPO.
+
+Descripción:
+
+ASCII Art Generator es una aplicación desarrollada en Python utilizando PyQt5, OpenCV y 
+PIL/Pillow, diseñada para convertir imágenes tradicionales en representaciones artísticas 
+mediante caracteres ASCII.
+
+El sistema incorpora múltiples motores de generación ASCII,
+permitiendo distintos estilos visuales, renderizados en color,
+procesamiento monocromático y exportación de resultados tanto
+en formato TXT como imagen renderizada.
+
+Características Principales:
+
+✔ Conversión Imagen → ASCII Art
+✔ Múltiples motores de renderizado ASCII
+✔ Soporte para ASCII monocromático y RGB
+✔ Personalización de caracteres ASCII
+✔ Exportación TXT
+✔ Exportación PNG/JPG/BMP
+✔ Selector de color de fondo
+✔ Renderizado HTML en QTextEdit
+✔ Interfaz moderna desarrollada en PyQt5
+✔ Procesamiento de imágenes con OpenCV
+✔ Escalado dinámico mediante slider
+✔ Sistema modular de generación ASCII
+
+Tecnologías Utilizadas:
+
+• Python 3
+• PyQt5
+• OpenCV
+• NumPy
+• Pillow (PIL)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Dibujo Artístico ASCII · 🔒 Modo Ético-Edition
+🎯 → Dibuja y convierte a arte ASCII.
+🔗 → github.com/Speedtige/Q_Dibujo_Artistico-Ascii
+📥 → https://mega.nz/file/39FjXazK#ghmNjJHsX7lEgU1AL9lNGGj7B7VSPSHglWhMY6fbZd8
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

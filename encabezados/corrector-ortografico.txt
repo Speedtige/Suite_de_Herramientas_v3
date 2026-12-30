@@ -1,0 +1,85 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Corrector Ortográfico
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.1
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Corrector Ortográfico?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📎 DICCIONARIOS CARGADOS |📑| PARA REFUERZO:
+
+➜ "Diccionario RAE cargado: {len(rae_allowed_words)} palabras")
+➜ "Diccionario EN cargado: {len(EN_allowed_words)} palabras")
+➜ "Diccionario Personal cargado: {len(dic_personal)} palabras")
+➜ "Palabras Cargadas en Diccionarios: {len(total_palabras)} palabras")
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Licencia:
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier persona
+que obtenga una copia de este software...
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL",
+SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Todas las definiciones de la RAE en .txt
+Las palabras se extrajeron del trabajo de: 
+✔ https://github.com/JorgeDuenasLerin/diccionario-espanol-txt
+
+Puede llegar y tomar los .txt y usarlos puesto que ya están pulidos. 
+Si quiere saber sobre el método de extracción lea lo que sigue.
+
+📎 NOTA:
+   • Para Agregar, el Diccionario, RAE, solamente, se Agregaron, 
+   las    Claves, es decir, las Palabras, más no su Definición, 
+   puesto que, no le mire, ninguna Finalidad, Todo el Trabajo, 
+   Sobre el Dic. RAE, las Key_Words, son las Genuinas, y se le 
+   agregan como Soporte a la Libreria: SpellChecker de 
+   spellchecker.
+
+📎 NOTA 2:
+   • El Diccionario, Nuevo Agregado, es el Diccionario
+   en Ingles, la Referencia, que me pasaron sobre este
+   es:
+    *Contact *GitHub *API *Training *Shop Blog *About 
+    © 2017 *GitHub, Inc. *Terms *Privacy *Security Status
+    *Help
+
+   • El Diccionario no me Pertenece, pero se Encuentra en 
+   GitHub con el nombre de:  [*javierarce/Words]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 De Caracter Gratuito, Portable,
+🎭 Open-Source, Didáctico y Free-Code.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ Atajos del Teclado:
+
+📎 F1
+• Para mostrar información del software.
+
+📎 CTRL+K
+⌨️ Para mostrar los Atajos del Teclado.
+
+📎 ESC
+• Cierra inmediatamente el Soft-Ware.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

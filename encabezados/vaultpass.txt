@@ -1,0 +1,68 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 VaultPass Generator
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  VAULT PASS GENERATOR v2.0
+  Generador de Contraseñas Seguras - Standalone Edition
+  Compatible con CryptoFile Vault V-05
+  Estilo: Cyberpunk / Dark Theme
+
+  Desarrollado por: 👉 Cristian M. Veliz Cano ✔
+	Versión del Soft: 👉 V-02
+	Nombre del Soft: ✨ VAULT PASS GENERATOR v2.0 ✨
+	✨ 🔒 Seguridad sin compromisos ✨
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💪 PUNTOS FUERTES DEL SOFTWARE
+Característica               Nivel               Descripción
+PBKDF2HMAC-SHA3-256          🔥🔥🔥              480k iteraciones, NIST SP 800-132 compliant
+CSPRNG                       🔥🔥🔥              secrets module (OS entropy) vs pseudo-random
+Entropía Semántica             🔥🔥              Diccionario de 180+ categorías con expansión
+Análisis de Fortaleza          🔥🔥              Cálculo de bits + tiempo de cracking estimado
+3 Modos de Generación          🔥🔥              Contraseñas, Múltiples, Frases Semánticas, Ultra
+UI Cyberpunk                   🔥🔥              Tema oscuro coherente, métricas visuales
+Seguridad Visual                 🔥              EchoMode password, toggle visibilidad
+Atajos de Teclado                🔥              Ctrl+G, Ctrl+M, Ctrl+C, ESC
+Salts Únicos                   🔥🔥              Cada contraseña usa salt criptográfico independiente
+
+Fortaleza Total Estimada: ~90-120 bits de entropía efectiva (equivalente a AES-128)
+
+╔━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+║                   ✨ VAULT PASS GENERATOR v2.0 ✨
+║   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+║   GENERADOR DE CONTRASEÑAS CRYPTOGRÁFICO - NIVEL MILITAR
+║   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+║
+║   Algoritmo:        PBKDF2-HMAC-SHA3-256 (480,000 iteraciones)
+║   Entropía:         CSPRNG vía OS (secrets.token_bytes)
+║   Estándar:         NIST SP 800-132 / FIPS 140-2
+║   Resistencia:      Anti-GPU/ASIC via computación intensiva
+║
+║   Features:
+║   • Generación de contraseñas aleatorias de alta entropía
+║   • Frases de paso semánticas con expansión de diccionario
+║   • Análisis de fortaleza con estimación de tiempo de cracking
+║   • Generación múltiple con salts únicos por contraseña
+║
+║   Compatible:      CryptoFile Vault V-05
+║   Tema:            Cyberpunk / Dark Terminal
+║
+║   Desarrollador:   👉 Cristian M. Veliz Cano ✔
+║   Versión:         1.0.0 (Build 2026)
+║   Licencia:        MIT License - Open Source
+║
+║   🔒 SEGURIDAD SIN COMPROMISOS
+║
+╚━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → VaultPass Generator · 🔒 Modo Ético-Edition
+🎯 → Genera contraseñas fuertes y reproducibles.
+🔗 → github.com/Speedtige/VaultPass_Generator_v2
+📥 → https://mega.nz/file/v8UymRQS#DZKSjsPgFLfHbTLlugP0RsxxshYSwMiveWxQ3iR8Plw
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,48 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Escaled Image Web Móvil
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 7
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Escaled Image Web Móvil?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Descripción:
+Aplicación web moderna para el procesamiento de imágenes
+directamente desde el navegador sin necesidad de instalar
+software adicional.
+
+Funciones principales:
+
+✔ Redimensionar imágenes manteniendo proporción
+✔ Convertir formatos (PNG, JPG, WEBP)
+✔ Control de calidad de compresión
+✔ Quita el Fondo de Culquier Imagen con la API-KEY de Remove Image Background
+✔ Pede Rotar la Imagen a Gusto
+✔ Tambien Control de Contraste, Vrillo, Calor, Grises, Etc.
+✔ Vista previa interactiva
+✔ Mezcla de imágenes (foreground / background)
+✔ Arrastre de imagen frontal dentro del canvas
+✔ Descarga directa de resultados
+
+Tecnologías utilizadas:
+HTML5
+CSS3
+JavaScript
+Canvas API
+
+Modo de ejecución:
+Aplicación completamente local compatible con
+Chrome, Edge, Firefox y navegadores modernos.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

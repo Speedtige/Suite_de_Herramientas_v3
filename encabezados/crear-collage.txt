@@ -1,0 +1,68 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Crear Collage VIP
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 2
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Crear Collage VIP?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CONCATENANDO IMÁGENES | OpenCV con Python
+¿Cómo concatenar imágenes horizontal y verticalmente con OpenCV?
+=======================================================================
+Crear Collage "VIP" – Generador Automático de Collages con OpenCV
+Crear Collage "VIP" es una aplicación de escritorio desarrollada en Python que permite
+generar collages de imágenes automáticamente a partir de múltiples fotografías
+seleccionadas por el usuario.
+
+La aplicación utiliza OpenCV para procesar y combinar imágenes mediante concatenaciones
+horizontales y verticales, generando distintas composiciones visuales dependiendo de
+la cantidad de imágenes seleccionadas. El sistema organiza las imágenes automáticamente,
+ajustando su tamaño y creando estructuras de collage dinámicas.
+
+El programa está diseñado para trabajar con colecciones de entre 2 y 18 imágenes,
+generando diferentes variantes de composición que el usuario puede visualizar antes
+de guardar el resultado final.
+
+Características principales
+Selección de múltiples imágenes desde el sistema.
+Generación automática de collages según la cantidad de imágenes seleccionadas.
+Soporte para composiciones entre 2 y 18 imágenes.
+Creación de diferentes estructuras de collage para una misma colección de imágenes.
+Redimensionamiento automático para mantener proporciones visuales.
+Vista previa interactiva del collage generado.
+Posibilidad de guardar el collage final como imagen.
+Interfaz gráfica sencilla desarrollada con Tkinter.
+Procesamiento de imágenes utilizando OpenCV e Imutils.
+Limpieza automática de archivos temporales generados durante el proceso.
+
+Tecnologías utilizadas
+Python
+OpenCV
+Tkinter
+Imutils
+Pillow (PIL)
+
+Objetivo del proyecto
+Este proyecto fue creado como una herramienta práctica para automatizar la creación
+de collages fotográficos, permitiendo generar composiciones visuales rápidamente sin
+necesidad de utilizar software de edición gráfica complejo.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Crear Collage VIP · 🔒 Modo Ético-Edition
+🎯 → Monta collages a partir de varias imágenes.
+🔗 → github.com/Speedtige/Crear_Collage_-VIP-_v2
+📥 → https://mega.nz/file/ugUjkIgS#PxD8NTXn2GRQU56tDI3Im_oJXDPVs0beQNET5MFfnEc
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

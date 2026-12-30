@@ -1,0 +1,83 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 MediaFire URL Extractor
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 9
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES MediaFire URL Extractor?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Descripción:
+Aplicación de escritorio desarrollada en Python con interfaz gráfica (PyQt5)
+que permite extraer automáticamente URLs de descarga directa desde carpetas
+de MediaFire y gestionar descargas múltiples en paralelo de forma eficiente.
+
+El sistema combina scraping web, consumo de API y procesamiento concurrente
+para ofrecer una experiencia rápida, moderna y estable.
+
+--------------------------------------------------------------------------------
+⚙️ Características principales:
+
+• Extracción automática de URLs desde carpetas de MediaFire
+• Extracción automática de URLs Individuales
+• Uso de la API oficial de MediaFire para obtener enlaces reales
+• Descarga de múltiples archivos en paralelo (multithreading)
+• Control dinámico de hilos (descargas simultáneas configurables)
+• Visualización de progreso en tiempo real (QProgressBar)
+• Medición de velocidad de descarga (KB/s en vivo)
+• Interfaz gráfica moderna (Dark UI estilo profesional)
+• Cancelación de descargas en ejecución
+• Manejo de errores robusto y validación de conexión a internet
+
+--------------------------------------------------------------------------------
+🧠 Tecnologías utilizadas:
+
+• Python 3.x
+• PyQt5 (Interfaz gráfica)
+• Requests (Peticiones HTTP)
+• BeautifulSoup (Parsing HTML / Scraping)
+• ThreadPoolExecutor (Concurrencia)
+• QThread + Signals (Arquitectura asíncrona GUI)
+
+--------------------------------------------------------------------------------
+🚀 Funcionamiento general:
+
+1. El usuario ingresa una URL de carpeta de MediaFire
+2. O bien URL´s, ya sea una o Varias, que no se encuentran dentro de alguna Carpeta
+3. El sistema extrae el "folder_key", O Analisa, la(s), URL(s), Unica(s)
+4. Se consulta la API de MediaFire para obtener archivos
+5. Se generan URLs de descarga directa
+6. El usuario inicia descargas múltiples
+7. Se ejecutan hilos paralelos para cada archivo
+8. Se muestra progreso (%) y velocidad (KB/s) en tiempo real
+
+--------------------------------------------------------------------------------
+💡 Puntos destacados (Portfolio Boost):
+
+✔ Arquitectura desacoplada (GUI + Worker Threads)
+✔ Uso correcto de señales en PyQt (Thread-safe)
+✔ Optimización mediante concurrencia
+✔ UI/UX moderna inspirada en herramientas reales
+✔ Manejo de red + scraping + API en un solo proyecto
+✔ Escalable (fácil agregar nuevas fuentes o servidores)
+
+--------------------------------------------------------------------------------
+📌 Notas:
+
+Este proyecto está orientado a demostrar habilidades en:
+- Desarrollo de software de escritorio
+- Automatización de descargas
+- Manejo de concurrencia
+- Diseño de interfaces modernas
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

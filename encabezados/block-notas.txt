@@ -1,0 +1,46 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Block de Notas
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 14
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+Correo Electronico @gmail: cristianvel2015mvc@gmail.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Block de Notas?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 Este software es una herramienta de edición de texto ligera, rápida y personalizable, pensada para el uso profesional y personal en el día a día.
+
+📍 Con este software podremos:
+
+⚫ Editar texto con numeración de líneas
+⚫ Personalizar la apariencia (fuentes y colores)
+⚫ Guardar y cargar archivos de texto (.txt)
+⚫ Contar palabras y caracteres en tiempo real
+⚫ Guardar automáticamente el trabajo en el navegador
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Teclas de Atajo dentro de este Software:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+teclas Combinadas de  Ctrl+I = Informacion Sobre App
+teclas Combinadas de  Ctrl+G = Guarda\nteclas Combinadas de Control-Shift-G = Guarda Como
+teclas Combinadas de  Ctrl+Q = Cerrar Applicación\nteclas Combinadas de  Ctrl+B = Buscar
+teclas Combinadas de  Ctrl+P = Imprimir\nteclas Combinadas de  Ctrl+O = Abrir un archivo *.txt, *.py, *.pyw
+teclas Combinadas de  Ctrl+N = Nuevo\nteclas Combinadas de  Ctrl+Z = Desahacer
+teclas Combinadas de  Ctrl+U = Rehacer\nteclas Combinadas de  Ctrl+A = Seleccionar Todo
+teclas Combinadas de  Ctrl+X = Cortar\nteclas Combinadas de  Ctrl+C = Copiar
+teclas Combinadas de  Ctrl+V = Pegar\nteclas Combinadas de  Ctrl+D = Limpiar (Resett)
+teclas Combinadas de  Ctrl+R = Reacer Todo\nteclas Combinadas de  Ctrl+F = Colocar Fecha y Hora Actuales
+teclas Combinadas de  Ctrl+Shift+C = Centrar App\nteclas Combinadas de  Ctrl+Shift+R = Reset Hall (Default)n
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

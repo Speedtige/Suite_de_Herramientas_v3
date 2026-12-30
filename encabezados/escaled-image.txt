@@ -1,0 +1,66 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Escaled Image
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 6
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Escaled Image?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Redimensionar Imagenes v5 – Herramienta gráfica para edición básica de imágenes
+Aplicación de escritorio desarrollada en Python con interfaz gráfica (Tkinter) que permite
+realizar múltiples operaciones sobre imágenes de forma sencilla. El programa está
+orientado a usuarios que necesitan redimensionar, convertir, editar y procesar imágenes
+rápidamente mediante una interfaz visual y atajos de teclado.
+
+Funcionalidades principales
+Redimensionar imágenes personalizando ancho y alto
+Convertir imágenes entre distintos formatos (PNG, JPG, JPEG, WEBP)
+Procesamiento por lotes de múltiples imágenes
+Eliminar fondo de imágenes automáticamente
+Mezclar dos imágenes mediante control deslizante de transparencia
+Convertir fotografías en dibujo tipo lápiz
+Vista previa de la imagen dentro de la aplicación
+Apertura rápida de la imagen generada
+Uso de atajos de teclado para acelerar el flujo de trabajo
+
+Tecnologías utilizadas:
+Python
+Tkinter (interfaz gráfica)
+OpenCV (procesamiento de imágenes)
+Pillow (manejo de imágenes)
+Rembg (eliminación de fondo)
+Multithreading para algunas tareas de procesamiento
+Características adicionales
+Interfaz con temas visuales personalizables
+Vista previa integrada
+Compatibilidad con empaquetado mediante PyInstaller
+Menú contextual y sistema de atajos de teclado
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              ⌨️ TECLAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Sus Teclas de Atajo Son:
+Con Control + C = Cambia Formato de IMG´s "X" a un Formto "Diferente"
+Con Control + D = Limpiamos, Todo
+Con Control + B = Quitamos el Fondo de la Imagen
+Con Control + M = Podremos Mesclar 2 Imagenes Diferentes
+Con Control + T = Comvertimos la Foto a Dibujo
+Con Control + E = Podremos Delinear, Cualquier Dibujo
+Con Control + I = Obtendremos el Cuadro de Información
+Con Teclas Control + Shift + O = Ingresamos una nueva Imagen
+Con Teclas Control + Shift + T = Modificamos el Tamaño de la IMG
+Todas las Teclas sin convinacion Shift funcionan solamente Minusculas
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

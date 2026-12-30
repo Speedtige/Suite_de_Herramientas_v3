@@ -1,0 +1,70 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Selected CV Creator
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 3
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Selected CV Creator?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• CV Template Selector – Visualizador y Apertura de Plantillas de Currículum
+  Selected CV Creator V2 es una aplicación de escritorio desarrollada en Python con PyQt5
+  que permite visualizar y seleccionar plantillas de currículum (CV) a partir de una
+  galería de diseños.
+
+• El programa muestra una colección de plantillas de currículum en formato de vista
+  previa (imágenes) y permite abrir automáticamente el archivo editable correspondiente
+  (DOCX) para que el usuario pueda modificarlo en su procesador de texto.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Características principales:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Visualización de plantillas de currículum en formato imagen
+  → Navegación entre diferentes diseños mediante paginación
+  → Interfaz gráfica simple con botones de navegación
+  → Apertura automática del archivo editable de la plantilla seleccionada
+  → Vista previa ampliada de cada diseño
+  → Navegación rápida entre páginas (Home / Previous / Next)
+  → Carga automática de plantillas desde una carpeta del sistema
+  → Interfaz centrada automáticamente en pantalla
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Funcionamiento del programa:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• La aplicación carga todas las plantillas disponibles desde una carpeta local.
+  → Cada plantilla se muestra como imagen de vista previa.
+  → El usuario puede navegar entre los diferentes diseños.
+  → Al seleccionar una plantilla, el programa abre automáticamente el archivo DOCX
+  → correspondiente para su edición.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Tecnologías utilizadas:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+→ Python
+→ PyQt5 (interfaz gráfica)
+→ QStackedWidget para navegación entre páginas
+→ QThread para carga de contenido
+→ Webbrowser para abrir archivos editables
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Aplicación:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Esta herramienta es útil para:
+  → Seleccionar plantillas de currículum profesional Crear CV de forma rápida
+  → Visualizar diseños antes de editarlos istemas de generación de CV basados en plantillas
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

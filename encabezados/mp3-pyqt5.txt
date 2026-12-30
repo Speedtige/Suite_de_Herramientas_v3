@@ -1,0 +1,60 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 MP3 PyQt5
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 22
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES MP3 PyQt5?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Description:
+El soft, es un mero ejemplo para crear, un Bonito Reproductor de medios en Audio, Podremos Reproducir
+medios en MP3 y OGG, Tambien podremos hacer uso de un pequeño metodo, con el cual podremos Extraer
+el Audio, de Cualquier Video, como Tambien tendremos una Serie de Atajos en Teclado, que seran de
+mucha alluda, podremos Invocar la Alluda de las Teclas (Atajos en Teclado), con la Letra (K),
+tambien podremos hacer Uso del Mouse, con Doble Clic, y Clic Normal para Pausar la Reproducción.
+
+Tambien tendremos Acceso a Una Lista de los Medios, con la cual con solo Darle Clic Normal sobre,
+el Medio Escogido, podremos Reproducirlo Inmediatamente, y no Inportando si esta en Reproducción,
+Aleatoria o Normal, tambien podremos Expandir o Contraer esta Pequeña Lista, Emergente, con Clic Derecho en el Moue,
+Accedemos a un Menú con el cual podremos hacer uso de la Variedad de Opciones que en el se Encuentra,
+tambien contamos con una Base de Datos para que no tengamos que estar escogiendo, cada que Innicializemos
+el Reproductor, pero lo Normal Ubiere sido que esta base de datos se uviere echo en el Directorio Raiz
+de la App; pero en su contra se decidio por crear la Base de Datos, Donde se desee, es decir, es como crear
+una Lista de Reproducción, por cada base de datos, es decir que tengo mil Medios que me gustan,
+pero quiero tener otra Lista con Otros 2mil Medios, OK; Listo, Creamos una Lista con los Primeros Medios,
+y en Otra Carpeta la Otra lista con los Otros Medios, y hasi podria seguir explicando lo tanto (Mucho),
+que este Soft, puede hacer pero no es el Caso, para finalizar tambien Agregare, que este soft, para,
+hacer mas Amena la Reproducción cuenta con un Visualizador de Gif´s, el Soft, trae por Default 50, Gif´s.
+
+Pero que pasa si Quiero colocarle más, OK, Listo, Tambien podremos Agregarle Más Gíf´s, el Submenú de los Gift´s,
+cuenta con su propio Tablero de Ajustes, y Aparte de lo Poco menciionado, tambien podremos Solamente,
+Arrastrar y Soltar la Cantidad de Medio que Deseemos, dentro del Reproductor, y Este de Inmediato los Agrega
+a la Lista en Reproducción, a la Base de Datos, y a la Lista Emergente, Tambien podremos Arrastrar y Soltar los Gif´s,
+para que estos se Agreguen Dentro la Lista a ser Visualizados en el Reproductor, pero estos Gif´s, no Ovedeceran a la,
+Base de Datos, es decir que estos Gif´s, no se Almacenaran dentro de la Base de Datos, cada que Innicializemos el Rep.
+Tendrmos que Escoger los Gif´s, perdon pero no vi Necesario que los Gif´s tambien tuvieren que ir dentro de la (DB),
+Data Base.
+
+Forma de Distribución:  Gratuita
+Bajo la Licencia: Open-Source y Free-Code
+Con la Tecnologia de: PyQt5  (Sin el Diseñador)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → MP3 PyQt5 · 🔒 Modo Ético-Edition
+🎯 → Reproductor y gestor de audio.
+🔗 → github.com/Speedtige/MP3_PyQt5_v_22.pyw
+📥 → https://mega.nz/file/qwsWkJaY#yFk2GdVYWyqLGpd5op5DetoPp_WmKkP6fpuxVi2Vuo8
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

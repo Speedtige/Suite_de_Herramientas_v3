@@ -1,0 +1,38 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Traductor VIP Web
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Traductor VIP Web?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Este software es una herramienta de traducción de idiomas potente, 
+	rápida y fiable, pensada para el uso profesional y personal en el 
+	día a día.
+
+• Con este software podremos:
+   ✔️ Traducir texto completo.
+   ✔️ Trabajar con una amplia lista de idiomas.
+   ✔️ Exportar traducciones a archivos TXT o PDF.
+   ✔️ Personalizar el tipo y tamaño de letra.
+   ✔️ Utilizar un motor de traducción estable y probado (Google Translate).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Traductor VIP Web · 🔒 Modo Ético-Edition
+🎯 → Traductor web con interfaz sencilla.
+🔗 → github.com/Speedtige/Traductor-VIP-Web
+📥 → https://mega.nz/file/ykt1QTib#z4uyR_J1xYqzVt2LDkZnHj4d7YzyAZX1AbpOjzMtFuY
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

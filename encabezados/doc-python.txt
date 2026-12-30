@@ -1,0 +1,171 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Visualizador de Documentación Python
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Visualizador de Documentación Python?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 Python Library Help Viewer es una herramienta visual 
+para consultar la documentación de cualquier librería 
+o módulo de Python instalado en tu sistema.
+
+✨ Permite visualizar el contenido de help() de forma 
+ordenada, con resaltado de sintaxis y sin necesidad 
+de usar la consola de comandos.
+
+═══════════════════════
+⚙️ FUNCIONAMIENTO
+═══════════════════════
+
+🔍 El programa funciona de forma SIMPLE y DIRECTA:
+
+1️⃣ Escribe el nombre de la librería en el campo de 
+   búsqueda (ejemplo: shutil, os, json, requests)
+
+2️⃣ Presiona ENTER o el botón "📖 Obtener Help"
+
+3️⃣ El sistema importa dinámicamente el módulo usando 
+   importlib y captura la salida de help()
+
+4️⃣ La documentación se muestra en el panel principal 
+   con resaltado de sintaxis cyberpunk
+
+5️⃣ El panel inferior muestra información adicional:
+   • Funciones disponibles
+   • Clases del módulo  
+   • Ruta del archivo
+   • Docstring resumido
+
+═══════════════════════
+✨ CARACTERÍSTICAS PRINCIPALES
+═══════════════════════
+
+✅ Visualización de help() en tiempo real
+✅ Resaltado de sintaxis Python (colores neón)
+✅ Lista de módulos comunes pre-cargada
+✅ Panel dual: Documentación + Detalles
+✅ Interfaz cyberpunk / terminal oscura
+✅ Captura de salida estándar (stdout)
+✅ Manejo de errores integrado
+✅ 100% OFFLINE - Sin conexión a internet
+
+═══════════════════════
+📋 OPERACIONES DISPONIBLES
+═══════════════════════
+
+📎 Buscar documentación de cualquier módulo
+📎 Ver funciones y clases disponibles
+📎 Explorar módulos built-in y de terceros
+📎 Limpiar pantalla para nueva búsqueda
+📎 Selección rápida de módulos comunes
+
+═══════════════════════
+⚡ ATAJOS DE TECLADO
+═══════════════════════
+
+⌨️ ENTER / RETURN
+   • Ejecuta la búsqueda del módulo ingresado
+
+⌨️ ESC  
+   • Cierra la ventana de información (este diálogo)
+   • En ventana principal: cierra la aplicación
+
+⌨️ F1
+   • Muestra esta ventana de información
+
+⌨️ CTRL + L
+   • Limpia la pantalla de resultados
+
+═══════════════════════
+📌 MÓDULOS SOPORTADOS
+═══════════════════════
+
+✔ Módulos Built-in: os, sys, shutil, json, re, etc.
+✔ Módulos de la librería estándar
+✔ Paquetes de terceros (si están instalados)
+✔ Módulos propios del usuario
+
+⚠️ NOTA: Solo muestra documentación de módulos 
+   instalados en el Python activo.
+
+═══════════════════════
+🛡️ SEGURIDAD Y PRIVACIDAD
+═══════════════════════
+
+✔ 🔒 SOLO LECTURA - No modifica archivos
+✔ 🔒 No borra, no mueve, no crea archivos
+✔ 🔒 No requiere permisos de administrador
+✔ 🔒 No accede a internet
+✔ 🔒 No guarda historial de búsquedas
+✔ 🔒 No transmite información externa
+
+💯% SEGURO - Solo visualiza documentación
+
+═══════════════════════
+💡 CONSEJOS DE USO
+═══════════════════════
+
+💡 Usa el combo de "Módulos Comunes" para acceder 
+   rápidamente a las librerías más utilizadas
+
+💡 Si un módulo de terceros no aparece, verifica que 
+   esté instalado con: pip install nombre_modulo
+
+💡 El panel inferior muestra las funciones públicas 
+   (sin guión bajo) para explorar rápidamente
+
+💡 El resaltado de sintaxis ayuda a identificar:
+   🩷 Clases (rosa)
+   💚 Funciones (verde neón)  
+   💙 Métodos (azul cian)
+   💛 Strings (amarillo)
+   🩶 Comentarios (gris)
+
+═══════════════════════
+⚠️ NOTAS IMPORTANTES
+═══════════════════════
+
+📌 Este software es un VISUALIZADOR únicamente
+📌 No ejecuta código, solo muestra documentación
+📌 Algunos módulos pueden no tener docstring completo
+📌 La velocidad depende del tamaño del módulo
+
+═══════════════════════
+📜 LICENCIA
+═══════════════════════
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier 
+persona que obtenga una copia de este software, para 
+utilizarlo sin restricción, incluyendo los derechos 
+de uso, copia, modificación y distribución.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN 
+GARANTÍA DE NINGÚN TIPO.
+
+═══════════════════════
+🎓 PROPÓSITO
+═══════════════════════
+
+📖 Diseñado para:
+   • Estudiantes de Python
+   • Desarrolladores que consultan documentación
+   • Quienes prefieren interfaz gráfica sobre terminal
+   • Aprendizaje y consulta rápida de APIs
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

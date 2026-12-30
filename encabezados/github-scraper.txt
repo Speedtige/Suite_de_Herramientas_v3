@@ -1,0 +1,80 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 GitHub Scraper
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES GitHub Scraper?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+======================================================================================
+GitHub Scraper Engine – Buscador de Proyectos con Interfaz Gráfica Moderna
+======================================================================================
+
+GitHub Scraper Engine es una aplicación de escritorio desarrollada en Python con PyQt5,
+diseñada para buscar y recopilar información de repositorios públicos alojados en GitHub
+mediante consultas introducidas por el usuario.
+
+La aplicación dispone de una interfaz gráfica moderna e intuitiva que permite introducir
+términos de búsqueda, establecer un límite de resultados y visualizar la información
+recopilada directamente desde la ventana principal.
+
+CARACTERÍSTICAS PRINCIPALES:
+
+- Búsqueda de repositorios públicos de GitHub mediante palabras clave.
+- Introducción personalizada de consultas de búsqueda.
+- Control del número máximo de proyectos que se desean recopilar.
+- Procesamiento de resultados mediante páginas de búsqueda.
+- Visualización del nombre y la descripción de los repositorios encontrados.
+- Identificación del lenguaje de programación cuando está disponible.
+- Presentación de estadísticas de estrellas y bifurcaciones (forks).
+- Barra de progreso con actualización de resultados en tiempo real.
+- Ejecución de búsquedas en segundo plano mediante QThread.
+- Cancelación de búsquedas en ejecución.
+- Consola integrada para mostrar la actividad del proceso.
+- Apertura directa de los repositorios seleccionados en el navegador web.
+- Verificación de la conexión a Internet antes de iniciar la búsqueda.
+- Gestión de respuestas HTTP y pausas ante limitaciones temporales de acceso.
+- Interfaz gráfica con hojas de estilo QSS personalizadas.
+
+TECNOLOGÍAS UTILIZADAS:
+
+- Python 3
+- PyQt5
+- Requests
+- BeautifulSoup4
+- Threading / QThread
+- ThreadPoolExecutor (importado en el proyecto)
+- HTML y selectores CSS para la extracción de resultados
+- GitHub como fuente de información
+
+APLICACIONES Y USOS:
+
+- Descubrimiento de proyectos de código abierto.
+- Búsqueda de repositorios por temática o tecnología.
+- Exploración de herramientas y utilidades desarrolladas por la comunidad.
+- Consulta de información básica sobre proyectos públicos.
+- Investigación y aprendizaje de nuevas soluciones de software.
+- Localización de repositorios de interés para desarrolladores.
+
+FILOSOFÍA DEL PROYECTO:
+
+GitHub Scraper Engine se presenta como una herramienta gratuita orientada a facilitar
+la exploración de repositorios públicos de GitHub, ofreciendo una interfaz gráfica
+accesible y controles sencillos para realizar búsquedas.
+
+Su distribución como software Open-Source busca facilitar el acceso al código fuente,
+el aprendizaje y la colaboración entre personas interesadas en el desarrollo de software.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

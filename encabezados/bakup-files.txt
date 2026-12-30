@@ -1,0 +1,80 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Bakup All Files
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Bakup All Files?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Vreve Descripción:
+  Interfaz PyQt5 (single-file) para insertar archivos en una DB SQLite (tabla new_employee)
+  y extraerlos. Incluye control de archivos temporales (TempFileManager)
+  con borrado automático al cerrar y reintentos.
+
+Descripción General: Crear un Bakup de nuestros Archivos Importantes y Poder Recuperarlos luego ya siendo de Uno en Uno O Todos Juntos.
+Base de Datos creada en: SQlite3, pero es aplicable a MySQL Siempre con ligeros Cambios en los Lenguajes MySQL y SQLite3
+Leguage de Programación en: PYTHON 3.8.3
+Enpaquetado con: Auto-Py-To-Exe.exe
+En la Tecnologia de -> El Original en: TKinter <-> Pero para esta Verción se adapta A: PyQt5 Sin el (designer.exe)
+Uso de la Base de Datos que se Escoge: PORTATIVILIDAD, ESTAVILIDAD, CONFIANZA, ENTRE MUCHOS OTROS MAS.
+Extra: La base de datos que se escogio, tambien es porque esta no NECESITA de ningun SOFT-WARE, ajeno.
+
+Con la necesidad de ir almacenando en algun medio, nuestros, Archivos (.txt, etc, etc, etc.), o Nuestros Videos, o 
+Nuestras Imagenes o Tracks (Archivos de Audio).
+Podremos ir almacenandolas Tambien dentro de Nuestras Bases de Datos Especificamente, creadas para ese fin
+o Proposito.
+Blob, nos Ofrece una Variedad, para ese fin siendo estos:
+
+TINYBLOB        = 255 byts
+BLOB            = 65,535 byts
+MEDIUMBLOB      = 16,777,215 byts
+LONGBLOB        = 4,294,967,295 byts
+
+Y En el Caso de Texto, esto:
+
+Los cuatro tipos de texto son TinyText, Text, MediumText y LongText
+Las columnas de blob y texto no pueden tener valores predeterminados
+Mapa de Varchar largo y largo al tipo de datos MediumText. Esta es una característica de compatibilidad.
+El conector MySQL/ODBC define los valores de blob como valores longvarbinary y de texto como longvarchar.
+Debido a que los valores de blob y texto pueden ser extremadamente largos, puede encontrar algunas 
+restricciones al usarlos.
+
+Pero:
+
+Para el Soft-Ware (PROGRAMA) de hoy lo haremos con LONGBLOB, para Crear un Bakup Con los Sig. Formatos
+(".mp3"), (".png"), (".jpg"), (".mp4"), (".pdf"), (".docx"),(".xlsx"), (".rar"), (".7z"), (".zip")
+y (".txt") etc. etc. es decir para que pueda almacenar casi TODOS, TODOS LOS ARCHIVOS, pero ojo que no podra
+ingresarlos todos pues todo depende en como se hallan creado, es decir con que tipo de bits, (CODIFICACIÓN),
+por ejemplo en el caso de Texto Plano (*.txt) hay varios tipos pero un de los mas comunes es el "utf-8",
+y este necesita si o si un trato especial ya que lo estamos tratando con LONGBLOB, en lugar de LongText (longvarchar)
+en fin, dependiendo con que codificacion se halla realizado. Este si Podra o no Ingresarlos dentro de la tabla
+LONGBLOB, que es la que tendremos en uso. de no poder ingresar el dato, Tratara si, pero dejara un espacio,
+en tabla (NONE), que a la larga perjudicaria, a la hora de la Recuperación de nuestros archivos, pero hoy no,
+con este ejemplo de BAKUP, no sera hasi. Esto es aplicable, Tanto para MySQL, como en SQLite3, 
+Siempre con ligeros Cambios en los Lenguajes MySQL y SQLite3.
+
+Pero por Portativilidad, y que no Requiere de Ningun Soft-Ware Externo, se Opta Por SQLite3.-
+
+Con esta Obción podremos, Tambien Crearlos donde los Necesitemos y podemos Recuperarlos en el momento,
+que lo Deseemos, y en el Directorio que Deseemos, de Uno en Uno O Todos Juntos, Como lo Muestra el Ejemplo 
+de Acontinuación,.-
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Bakup All Files · 🔒 Modo Ético-Edition
+🎯 → Copia de seguridad de carpetas completas.
+🔗 → github.com/Speedtige/Bakup_All_Files_PyQt5
+📥 → https://mega.nz/file/L1tlXQaA#dRJi4YsV874CsVTYQRCvzSAYk0k9qoOluD3BU0X6bVM
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,53 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Proyecto Locker PRO (ejemplo)
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Proyecto Locker PRO (ejemplo)?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Locker-Pro es un proyecto demostrativo enfocado en la reproducción de videos 
+cortos mediante una interfaz web simple, construido utilizando HTML, CSS y JavaScript.
+
+Este proyecto presenta una galería dinámica de contenido donde los usuarios pueden 
+visualizar videos desde distintas fuentes externas como Cloudinary, YouTube, Google 
+Drive y MEGA, permitiendo comprender cómo integrar múltiples servicios de reproducción 
+en una sola aplicación.
+
+Su objetivo principal es servir como una base práctica para desarrolladores que desean 
+aprender sobre:
+
+Renderizado dinámico de contenido mediante JavaScript
+Creación de interfaces tipo galería (grid)
+Implementación de reproductores de video personalizados
+Detección y adaptación de diferentes formatos de video
+Interacción del usuario mediante eventos
+
+Locker-Pro está diseñado como un proyecto ligero y funcional que puede ser desplegado 
+en entornos estáticos como GitHub Pages, sin necesidad de backend.
+
+Este proyecto puede ser extendido fácilmente para incluir nuevas funcionalidades como 
+listas dinámicas, bases de datos, autenticación de usuarios o sistemas de recomendación.
+
+Locker-Pro no es solo un visor de videos, sino una base adaptable para el desarrollo 
+de plataformas multimedia modernas.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Proyecto Locker PRO (ejemplo) · 🔒 Modo Ético-Edition
+🎯 → Maqueta de pantalla de bloqueo estilo PRO.
+🔗 → github.com/Speedtige/Proyecto-Locker-Pro-Ejemplo-
+📥 → https://speedtige.github.io/Proyecto-Locker-Pro-Ejemplo-/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

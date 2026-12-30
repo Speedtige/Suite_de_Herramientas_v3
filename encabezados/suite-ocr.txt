@@ -1,0 +1,97 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Suite OCR
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Suite OCR?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🧠 Suite Image White OCR
+Versión        : v-01
+Framework      : PyQt5
+Lenguaje       : Python 3
+
+Desarrollado por:
+Cristian M. Veliz Cano
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DESCRIPCIÓN:
+
+Suite Image White OCR es una herramienta de escritorio desarrollada con Python y PyQt5 orientada al 
+procesamiento de imágenes mediante OCR, lectura y generación de códigos QR, esteganografía y 
+conversión de archivos PDF e imágenes.
+
+El proyecto fue creado con fines:
+
+• Educativos
+• Didácticos
+• Éticos
+• Open-Source
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FUNCIONES PRINCIPALES:
+
+✔ OCR → Imagen a Texto
+✔ OCR → Imagen a PDF
+✔ Escaneo de imágenes
+✔ Procesamiento con OpenCV
+✔ Lectura de códigos QR
+✔ Generación de QR
+✔ Esteganografía
+✔ Conversión PDF ⇄ Imagen
+✔ Conversión de Imágenes ⇄ PDF
+✔ Interfaz modular con múltiples tabs
+✔ Visor Independiente para PDF´s (Sumatra Pro - Portable.dll)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TECNOLOGÍAS UTILIZADAS:
+
+• Python 3
+• PyQt5
+• OpenCV
+• Tesseract OCR
+• PyMuPDF
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ATAJOS DISPONIBLES:
+
+Ctrl + I  → Información del software
+Ctrl + K  → Atajos de teclado
+Ctrl + Q  → Limpiar contenido
+ESC       → Cerrar aplicación
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LICENCIA MIT
+
+Copyright (c) 2026
+Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier persona que obtenga
+una copia de este software y de los archivos de documentación asociados,
+para utilizar el Software sin restricción, incluyendo sin limitación
+los derechos de uso, copia, modificación, fusión, publicación,
+distribución y sublicencia.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Open-Source • Free-Code • Ethical Software • Educational Purpose
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Suite OCR · 🔒 Modo Ético-Edition
+🎯 → Extrae texto de imágenes y documentos.
+🔗 → github.com/Speedtige/Suite-OCR
+📥 → https://mega.nz/file/qgEX3IrK#CVZOJ42CDUpNPPdLqKajdPcnMtrDQGe7rmx_aq24x3o
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,61 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Media Player PyQt5
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 34
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Media Player PyQt5?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Description:
+Esté Soft, es un Mero Ejemplo, para Crear un Bonito y Divertido, 
+Reproductor de Medios, ya Sean, Medios en Audio o Midos de Video 
+siendo esta la Lista de Medios, con los que podran ser Reproducidos:
+("mp4"), ("mp4v"), ("mkv"), (avi"), (avf"), (divx"), (flv"), (mpg"), 
+(m4a"), (wmv"), (rmvb"), (gif"), En Video y (wap"), (webm"), (cda"), 
+(flac"), (mp3"), para Audio.
+
+Tambien cuenta con Un Menú bastante Robusto, hasi como con Atajos de 
+Teclado, y Tambien podremos hacer uso del Mouse, en distintas Formas, 
+cuenta con una, pequeña Lista (Emergente), para los Medios Agregados 
+para su Reproducción, hasi como tambien, podremos Agregar Medios, y 
+Agregar Medios con solamente Arrastrar y Soltar, No Inportando la Cantidad 
+de Medios, que Deseemos, cuenta con una Pequeña Base  de Datos, para no 
+estar Escogiendo los Medios cada que Iniciemos, el Soft,  y con este soft, 
+si Podremos Cambiar de lista de Medios, es decir, que podremos Cambiar de 
+Base de Datos, tantas Beces Querramos, pues sus Hermanos los Reproductores, 
+de Audio Solamente (MP3_PySide2_v_15) y (MP3_PyQt5_v_15), estos no pueden hacer, 
+el soft obedece a una Cantidad, considerable de Opciónes, para su Reproducción.
+
+Aparte que nos da una pequeña, Información sobre el Medio, si en caso la Tubiera 
+el Medio, con solamente precionar la tecla en el Teclado Númerico, Número 5, 
+Podremos Expandir la Pantalla a Tamaño Completo con Doble Clic o con la tecla 
+F11, y podria seguir, mencionando lo mucho o poco que puede hacer pero no es 
+el Caso, Espero sea de su Agrado.
+
+Forma de Distribución:  Gratuita
+Bajo la Licencia: Open-Source y Free-Code
+Con la Tecnologia de: PyQt5  (Sin el Diseñador)
+
+Nota: La Base de Datos es Compatible con sus Primos (Media Player - VLC_v14) en 
+(PyQt5 y PySide2) y su Hermano (Media Player (V.I.P.v34)) en (PySide2)). Y Viceversa, 
+La Base de Datos de Estos 2 Hermanos, son compatibles con sus Primos.-
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Media Player PyQt5 · 🔒 Modo Ético-Edition
+🎯 → Reproductor multimedia de escritorio.
+🔗 → github.com/Speedtige/Media_Player_PyQt5v-v_34
+📥 → https://mega.nz/file/Pw9UnbrK#X3-nGioAGmVOPrrO_NqAb52J2qTdXkCNzGMyxas4RhY
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

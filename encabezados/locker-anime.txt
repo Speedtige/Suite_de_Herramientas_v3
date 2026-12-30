@@ -1,0 +1,50 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Locker Anime (ejemplo)
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Locker Anime (ejemplo)?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Locker-Anime es un proyecto demostrativo diseñado con fines educativos, 
+cuyo objetivo es mostrar de forma práctica cómo estructurar una plataforma 
+web de contenido multimedia utilizando tecnologías base como HTML, CSS y JavaScript.
+
+Este ejemplo simula un contenedor de anime donde se integran múltiples fuentes 
+de reproducción, como Google Drive, MEGA y Cloudinary, permitiendo comprender cómo 
+trabajar con distintos servicios de almacenamiento.
+
+El proyecto está pensado como una guía para estudiantes y desarrolladores en formación, 
+mostrando conceptos clave como:
+
+Organización de contenido dinámico mediante JavaScript
+Uso de interfaces por pestañas (Tabs)
+Integración de reproductores de video embebidos
+Manejo de eventos e interacción con el usuario
+Adaptabilidad del código para otros tipos de contenido
+
+Además, sirve como base escalable para proyectos más complejos, donde se puede implementar 
+autenticación, bases de datos, servidores reales y sistemas de gestión de contenido.
+
+Locker-Anime no es solo un visor de anime, sino una plantilla de aprendizaje orientada a 
+enseñar cómo construir plataformas modernas de distribución de contenido desde cero.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Locker Anime (ejemplo) · 🔒 Modo Ético-Edition
+🎯 → Maqueta de pantalla de bloqueo con temática anime.
+🔗 → github.com/Speedtige/Locker-Anime-Ejemplo-
+📥 → https://speedtige.github.io/Locker-Anime-Ejemplo-/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

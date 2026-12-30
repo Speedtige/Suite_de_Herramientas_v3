@@ -1,0 +1,209 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Sistema de Vigilancia
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión:  • V-03
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Licencia: Gratuito  • Open Source
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Sistema de Vigilancia?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DESCRIPCIÓN GENERAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Sistema de videovigilancia desarrollado completamente en
+Python y PyQt5, diseñado para ofrecer una solución moderna,
+estable y escalable para la supervisión de cámaras locales
+USB e IP.
+
+La arquitectura del proyecto utiliza OpenCV como motor
+principal de captura de video para evitar las limitaciones
+del backend multimedia de Windows y conseguir un acceso más
+estable a los dispositivos de captura.
+
+El sistema permite administrar múltiples cámaras de forma
+simultánea desde una misma interfaz gráfica, manteniendo
+procesos independientes para la captura, visualización,
+grabación y reproducción de evidencias.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CARACTERÍSTICAS PRINCIPALES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✔ Soporte para cámaras USB.
+✔ Soporte para cámaras IP mediante:
+
+      • HTTP
+      • RTSP
+      • MJPEG
+      • RTMP
+
+✔ Visualización simultánea de múltiples cámaras.
+✔ Grabación independiente por cámara.
+✔ Captura de fotografías en alta calidad.
+✔ Vista previa inmediata de fotografías.
+✔ Reproducción integrada de videos.
+✔ Reproducción integrada de Imagenes.
+✔ Lista de reproducción multimedia.
+✔ Control de volumen.
+✔ Barra de progreso del video.
+✔ Navegación entre archivos multimedia.
+✔ Modo pantalla completa.
+✔ Administración dinámica de dispositivos.
+✔ Apertura directa de carpetas de capturas
+  y grabaciones.
+✔ Interfaz completamente desarrollada con PyQt5.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CAPTURA Y PROCESAMIENTO DE VIDEO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Captura mediante OpenCV.
+• Hilos independientes para cada cámara.
+• Actualización continua de cuadros.
+• Bajo consumo de memoria.
+• Procesamiento en tiempo real.
+• Conversión automática OpenCV → Qt.
+• Medición de FPS por dispositivo.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DETECCIÓN MEDIANTE OPENCV
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El sistema incorpora soporte para los clasificadores Haar
+Cascade incluidos en OpenCV.
+
+Entre ellos:
+
+    • Rostros frontales
+    • Rostros de perfil
+    • Ojos
+    • Sonrisas
+    • Cuerpo completo
+    • Parte superior del cuerpo
+    • Automóviles
+    • Placas
+    • Diversos clasificadores adicionales
+
+Las capturas pueden almacenarse con las detecciones
+dibujadas directamente sobre la imagen.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+GESTIÓN DE EVIDENCIAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Fotografías:
+
+    • Formato JPG
+    • Alta calidad
+    • Marca de fecha y hora
+    • Nombre automático
+
+Videos:
+
+    • Grabación individual
+    • Archivos MP4
+    • Inicio y finalización independiente
+    • Organización automática
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ARQUITECTURA DEL SOFTWARE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El proyecto se encuentra dividido en módulos independientes
+para facilitar su mantenimiento y futura expansión.
+
+Entre ellos:
+
+    • CameraManager
+    • CameraWidget
+    • IPCameraWidget
+    • VideoCaptureThread
+    • ImageViewerWidget
+    • PhotoCaptureThread
+    • VideoPlayerWidget
+    • FrameManager
+
+Lo anterior permite desacoplar la lógica de captura,
+procesamiento, reproducción y administración de dispositivos.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TECNOLOGÍAS UTILIZADAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Python
+• PyQt5
+• OpenCV
+• Pillow (PIL)
+• QThread
+• Qt Multimedia
+• NumPy
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OBJETIVO DEL PROYECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollar una plataforma profesional de videovigilancia
+capaz de integrar cámaras locales e IP, proporcionando una
+interfaz intuitiva, una captura estable mediante OpenCV y una
+arquitectura modular preparada para futuras ampliaciones.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NOTA DEL PROYECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Si en caso, la Velocidad, en el Video, es O, Demaciado, 
+Lenta, O, Demaciado, Rapida, el Reproductor, Integrado, 
+Cuenta, con 2 Pequeños, Botones, en la Esquina Inferior,
+Izquierda, que son los Controles, de Velocidad, en el 
+Rate, o Frame x Segundo, pudiendo, solventar, el Pequeño,
+Inprevisto, de desenpeño al Reproducir, el Video, que se
+Graba en este Soft.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Licencia:
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita,
+a cualquier persona que obtenga una copia
+de este software y de los archivos de
+documentación asociados, para utilizar el
+Software sin restricción, incluyendo sin
+limitación los derechos de uso, copia,
+modificación, fusión, publicación,
+distribución, sublicencia y/o venta
+de copias del Software, Más, No los Derechos,
+de Autor.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL",
+SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 De Carácter Gratuito, Instalable,
+🎭 Open-Source, Didáctico y Free-Code.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Sistema de Vigilancia · 🔒 Modo Ético-Edition
+🎯 → Cámara con detección y grabación.
+🔗 → github.com/Speedtige/Sistema_de_Vigilancia_v3
+📥 → https://mega.nz/file/PstgERIC#h8kouq1BzzMhLHbldOKDZw1z2vvESmmTMCIR5qfZHnk
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,37 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Sopa de Letras WEB
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Sopa de Letras WEB?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Juego, pensado con Simplicidad, en el Clasico de la Sopa de leras, contiene
+	Varios Cientos, de Letras y Niveles Infinitos, donde se podran pasar Horas,
+	de entretenimiento, y de Paz Mental, Ideal para tomarlo, como un Simple,
+	Ejemplo, de en como poder crear, su Propio Juego, ya que este Realmente,
+	su propocito, es con suma Cimplesa en la cual solamente, nace como un mero,
+	Ejemplo de la Creación, de un Juego, de este se tomo para crear a su Omologo, 
+	en Python, con PyQt5.
+
+• Espero les sea de Utilidad, y de Provecho, ahunquesea, solamente, como mero Ejemplo.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Sopa de Letras WEB · 🔒 Modo Ético-Edition
+🎯 → Generador y juego de sopa de letras.
+🔗 → github.com/Speedtige/Sopa-de-Letras-WEB
+📥 → https://mega.nz/file/Sg8yzKYA#QjYkqrWMc4KXZNUwCEVL0QLedEQCJD8y6k0-8_6-_l4
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

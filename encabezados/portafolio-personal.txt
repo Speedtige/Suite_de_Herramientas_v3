@@ -1,0 +1,144 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Portafolio Personal
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Portafolio Personal?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Descripción:
+Portafolio personal de desarrollo de software diseñado para
+presentar proyectos, aplicaciones de escritorio, herramientas
+Python y desarrollos web.
+
+El sitio funciona como una vitrina profesional donde se muestran
+diferentes proyectos organizados por categoría y con acceso a
+demostraciones, descargas y repositorios públicos cuando están
+disponibles.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECCIONES DEL PORTAFOLIO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✔ Python Projects
+Aplicaciones desarrolladas en Python utilizando diferentes
+frameworks como Tkinter, PyQt y otras herramientas de desarrollo.
+
+✔ Desktop Applications
+Aplicaciones de escritorio orientadas a utilidades, herramientas
+OSINT y software experimental desarrollado como proyectos personales.
+
+✔ Web Projects
+Proyectos desarrollados con tecnologías web modernas y publicados
+como demostraciones interactivas.
+
+✔ About
+Información del desarrollador, contacto y presentación personal.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FUNCIONALIDADES DEL SITIO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✔ Navegación por pestañas (Tabs)
+✔ Tarjetas dinámicas de proyectos
+✔ Vista previa ampliada de imágenes
+✔ Modal de demostración integrado
+✔ Ventana demo estilo navegador
+✔ Descarga directa de aplicaciones
+✔ Aviso modal para proyectos con código privado
+✔ Fondo dinámico según sección
+✔ Diseño moderno orientado a portafolio profesional
+✔ Compatible con navegadores modernos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TIPOS DE PROYECTOS MOSTRADOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✔ Herramientas Python
+✔ Aplicaciones de escritorio
+✔ Interfaces gráficas
+✔ Herramientas OSINT
+✔ Proyectos experimentales
+✔ Interfaces web interactivas
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TECNOLOGÍAS UTILIZADAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+HTML5
+CSS3
+JavaScript (ES6)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NOTA SOBRE CÓDIGO FUENTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Algunos proyectos incluidos en este portafolio no publican su código
+fuente por decisión del autor, ya sea por motivos de desarrollo
+experimental, propiedad intelectual o seguridad.
+
+Sin embargo, pueden mostrarse demostraciones funcionales o versiones
+descargables para evaluación.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Licencia:  MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Secciones
+
+Proyectos de Python
+Aplicaciones de escritorio
+Proyectos Web
+Acerca de
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Notas
+
+Es posible que algunos proyectos no incluyan código fuente público debido a
+experimentación de desarrollo, propiedad intelectual o
+consideraciones de seguridad.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+© 2026
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Portafolio Personal · 🔒 Modo Ético-Edition
+🎯 → Portafolio web para mostrar proyectos.
+🔗 → github.com/Speedtige/Portafolio-personal
+📥 → https://speedtige.github.io/Portafolio-personal/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

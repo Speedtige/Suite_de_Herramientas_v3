@@ -1,0 +1,29 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 De MP4 a MP3
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES De MP4 a MP3?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Este es un pepequeño ejemplo de un Conversor, Unicamente, para pasar de .mp4 a .mp3 en (PQT5 & moviepy)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → De MP4 a MP3 · 🔒 Modo Ético-Edition
+🎯 → Extrae el audio de un vídeo en un paso.
+🔗 → github.com/Speedtige/De-MP4-a-MP3
+📥 → https://mega.nz/file/vwkkGBxK#Vu-f-29orqpK6F775P9xyu-md3sGMjXCnCRpmESxZgQ
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

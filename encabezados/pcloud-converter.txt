@@ -1,0 +1,95 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 pCloud URL Converter
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Desarrollado Por: Cristian M. Veliz Cano
+Versión del Soft: V-pCloud-01
+Nombre del Soft: "pCloud URL Converter"
+Distribución: Gratuito --> OPEN-SOURCE / FREE-CODE <--
+Licencia: MIT License
+Tecnología Principal: Python + PyQt5
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+pCloud URL Converter – Conversor de Enlaces Públicos de pCloud a URLs Directas
+
+DESCRIPCIÓN GENERAL:
+
+pCloud URL Converter es una aplicación de escritorio desarrollada en Python con
+PyQt5 que permite procesar enlaces públicos de pCloud (publink) y obtener sus
+respectivas URLs directas de descarga mediante la API de pCloud.
+
+La aplicación cuenta con una interfaz gráfica moderna, con un diseño visual oscuro,
+controles intuitivos y áreas de texto independientes para introducir los enlaces
+originales y visualizar los resultados obtenidos.
+
+Su funcionamiento permite introducir múltiples URLs, procesarlas individualmente
+y presentar los enlaces directos resultantes en una lista de salida.
+
+CARACTERÍSTICAS PRINCIPALES:
+
+- Interfaz gráfica desarrollada con PyQt5.
+- Diseño visual moderno con tema oscuro y estilos QSS personalizados.
+- Conversión de enlaces públicos de pCloud a URLs directas.
+- Procesamiento de múltiples enlaces introducidos en líneas independientes.
+- Extracción del código identificador del enlace mediante expresiones regulares.
+- Consulta de la API de pCloud para obtener la información de descarga.
+- Construcción de URLs directas utilizando el host y la ruta proporcionados por la API.
+- Validación de la presencia del código identificador en cada enlace.
+- Comprobación de la respuesta de la API y de los datos necesarios para construir la URL.
+- Visualización de resultados en un área de texto de solo lectura.
+- Botón para iniciar la conversión de los enlaces introducidos.
+- Botón para limpiar el área de entrada.
+- Botón para limpiar el área de resultados.
+- Atajo de teclado Ctrl+Q para limpiar simultáneamente la entrada y la salida.
+- Tecla ESC para cerrar la aplicación.
+- Centrado automático de la ventana en la pantalla.
+- Verificación de la conexión a Internet antes de iniciar la conversión.
+- Manejo de errores durante el procesamiento de los enlaces.
+- Compatibilidad con la gestión de rutas de recursos para ejecución mediante Python
+  o aplicaciones empaquetadas con PyInstaller.
+
+TECNOLOGÍAS UTILIZADAS:
+
+- Python 3.
+- PyQt5: creación de la interfaz gráfica.
+- Requests: solicitudes HTTP y comunicación con la API de pCloud.
+- Regular Expressions (re): extracción del código de los enlaces.
+- API de pCloud: consulta de enlaces públicos de descarga.
+- PyInstaller: compatibilidad con rutas de recursos en aplicaciones empaquetadas.
+- QSS: personalización de la apariencia visual de la interfaz.
+
+APLICACIONES Y USOS:
+
+- Procesamiento de enlaces públicos de pCloud.
+- Obtención de URLs directas de descarga cuando la API lo permite.
+- Conversión por lotes de varios enlaces introducidos por el usuario.
+- Organización y consulta de enlaces resultantes.
+- Simplificación del procesamiento manual de enlaces públicos.
+
+FUNCIONAMIENTO GENERAL:
+
+1. El usuario introduce uno o varios enlaces públicos de pCloud.
+2. La aplicación comprueba la conexión a Internet.
+3. Cada enlace se procesa individualmente.
+4. Se extrae el código identificador mediante una expresión regular.
+5. Se consulta la API de pCloud para solicitar los datos de descarga.
+6. Si la respuesta contiene los datos necesarios, se construye la URL directa.
+7. Los resultados se muestran en el área de salida, uno por línea.
+
+FILOSOFÍA DEL PROYECTO:
+
+pCloud URL Converter se desarrolla como una herramienta de escritorio gratuita,
+orientada a facilitar el procesamiento de enlaces públicos mediante una interfaz
+gráfica sencilla y accesible.
+
+El proyecto se presenta bajo una filosofía Open-Source / Free-Code, promoviendo
+el acceso al código fuente, el aprendizaje y la posibilidad de estudiar, modificar
+y compartir el software conforme a las condiciones de su licencia.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Desarrollado por: Cristian M. Veliz Cano
+Software gratuito y de código abierto (Open-Source).
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

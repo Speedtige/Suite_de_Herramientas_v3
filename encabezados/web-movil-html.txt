@@ -1,0 +1,29 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Rep Web Móvil HTML
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Rep Web Móvil HTML?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Plantilla web pensada para pantallas pequeñas.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Rep Web Móvil HTML · 🔒 Modo Ético-Edition
+🎯 → Plantilla web pensada para pantallas pequeñas.
+🔗 → github.com/Speedtige/Rep_Web_Movil-HTML
+📥 → https://mega.nz/file/W0UnwRyb#JyR0yE0tGreXeR0V9-2RDI7oOO6lp1KH0DLNlX4QgDU
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,120 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Qt UI Compiler Suite
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⭐ Desarrollado por: 👉 Cristian M. Veliz Cano
+⭐ Nombre del Soft: ✨ Qt UI Compiler Suite  v_1 ✨
+⭐ Versión del Soft: 👉 V-01
+⭐ Lenguaje: Python 3.8+
+⭐ Interfaz: PyQt5
+⭐ Licencia: MIT
+⭐ Tipo: Open-Source · Herramienta de escritorio
+
+✨ Suite de compilación de interfaces Qt Designer a Python. ✨
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚙️ ¿QUÉ ES ✨ Qt UI Compiler Suite  v_1 ✨?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Este Soft-Ware fue diseñado para facilitar la conversión
+de archivos de interfaz de usuario (.ui) creados con Qt Designer
+a código Python ejecutable, desde una interfaz gráfica simple,
+intuitiva y práctica.
+
+⚙️ El funcionamiento del Programa es Directo:
+
+📄 El Usuario únicamente debe seleccionar los archivos .ui
+con los que desea trabajar y posteriormente indicar la acción
+de compilación deseada.
+
+⭐ El Soft-Ware permite trabajar con:
+
+✔ Archivos .ui Individuales
+✔ Múltiples Archivos .ui
+✔ Directorios Completos con .ui
+✔ Compilación por lotes (Batch)
+👀 Vista previa del código generado
+✔ Estadísticas de archivos procesados
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Nota Importante:
+
+➜ Este Soft-Ware trabaja completamente de forma Local.
+
+✔ No requiere conexión a Internet.
+✔ No utiliza Servicios Externos.
+✔ No transmite Información.
+✔ No realiza Sincronizaciones Remotas.
+
+💯% OFF-LINE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ Atajos del Teclado:
+
+📎 F1
+• Para mostrar información del software.
+
+📎 CTRL+K
+⌨️ Para mostrar los Atajos del Teclado.
+
+📎 ESC
+• Cierra inmediatamente el Soft-Ware.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Licencia:
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier persona
+que obtenga una copia de este software y de los archivos de
+documentación asociados, para utilizar el Software sin
+restricción, incluyendo sin limitación los derechos de uso,
+copia, modificación, fusión, publicación, distribución,
+sublicencia y/o venta de copias del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL",
+SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 De Caracter Gratuito, Portable,
+🎭 Open-Source, Didáctico y Free-Code.
+
+🛠️ Diseñado para Estudio,
+Aprendizaje y Conversión de Interfaces Qt.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Comando de Compilación:
+
+pyuic5 archivo.ui -o archivo.py -x
+
+Donde:
+• pyuic5: Compilador de interfaces Qt
+• archivo.ui: Archivo de entrada (Qt Designer)
+• -o archivo.py: Archivo de salida Python
+• -x: Genera código ejecutable standalone
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+"Una Suite Compacta para Compilar Interfaces Qt Designer 
+a Python desde una única ventana."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Qt UI Compiler Suite · 🔒 Modo Ético-Edition
+🎯 → Compila archivos .ui de Qt Designer a Python.
+🔗 → github.com/Speedtige/Q-UI-Resource-Builder-V-01
+📥 → https://mega.nz/file/2slUgbQA#XcBqcwzqfXzz4vCPJWJDHDhZ_z5dZ5o2scBppPzDCdk
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

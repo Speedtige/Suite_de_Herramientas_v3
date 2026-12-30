@@ -1,0 +1,94 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 CryptoFile Vault
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES CryptoFile Vault?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Este Soft-Ware fue diseñado para encriptar y desencriptar
+cualquier tipo de archivo de forma segura utilizando
+criptografía simétrica con clave personalizada.
+
+⚙️ El funcionamiento del Programa es Directo:
+
+📄 El Usuario selecciona archivos individuales o múltiples,
+   ingresa una clave privada, y el sistema los encripta
+   convirtiéndolos en archivos seguros .dat
+
+⭐ El Soft-Ware permite trabajar con:
+
+✔ Archivos Individuales de Cualquier Tipo (*.*)
+✔ Múltiples Archivos (auto-comprime en ZIP y encripta)
+✔ Múltiples Archivos (auto-comprime en ZIP y encripta, Con Gerarquia de Arbol)
+✔ Con Compreción, y Des-Compreción, Original, [osea si tiene Gerarquia de Arbol]
+✔ Directorios Completos (con contenido recursivo, [Gerarquia de Arbol])
+✔ Desencriptación con Recuperación de Nombres Originales, [Gerarquia de Arbol]
+✔ Extracción Organizada en Carpeta "Desencriptados", [Gerarquia de Arbol]
+✔ Con Visor, para Ver la Gerarquia del Arbol de 2 Formas, y poder Hacer Una Revición
+✔ Con Visor, de LOG´s [EVENTOS], que hemos Hecho hasta el Momento, Herrores, o Auditoria
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Nota Importante:
+
+➜ Este Soft-Ware trabaja completamente de forma Local.
+
+✔ No requiere conexión a Internet.
+✔ No utiliza Servicios Externos.
+✔ No transmite Información.
+✔ Criptografía AES-128 en modo CBC.
+✔ Las claves NO se almacenan.
+
+💯% OFF-LINE y SEGURO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️ Atajos del Teclado:
+
+📎 F1
+• Para mostrar información del software.
+
+📎 CTRL+K
+⌨️ Para mostrar los Atajos del Teclado.
+
+📎 ESC
+• Cierra inmediatamente el Soft-Ware.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 Licencia:
+
+MIT License
+
+Copyright (c) 2026 Cristian M. Veliz Cano
+
+Se concede permiso, de forma gratuita, a cualquier persona
+que obtenga una copia de este software...
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL",
+SIN GARANTÍA DE NINGÚN TIPO.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔐 Algoritmo de Encriptación:
+
+➜ Fernet (AES-128 en modo CBC + HMAC)
+➜ ZIP (pyzipper) ↔ Con soporte password ↔ CON CONTRASEÑA AES-256
+➜ Clave derivada mediante PBKDF2HMAC (100,000 iteraciones)
+➜ Salt aleatorio único por cada archivo
+➜ Verificación de integridad integrada
+➜ Verificación de la Creación del Archivo RESUMEN-LOG
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

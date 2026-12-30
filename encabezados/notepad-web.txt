@@ -1,0 +1,37 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 NotePad VIP Web
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES NotePad VIP Web?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 Este software es una herramienta de edición de texto ligera, rápida y personalizable, pensada para el uso profesional y personal en el día a día.
+
+📍 Con este software podremos:
+
+⚫ Editar texto con numeración de líneas
+⚫ Personalizar la apariencia (fuentes y colores)
+⚫ Guardar y cargar archivos de texto (.txt)
+⚫ Contar palabras y caracteres en tiempo real
+⚫ Guardar automáticamente el trabajo en el navegador
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → NotePad VIP Web · 🔒 Modo Ético-Edition
+🎯 → Bloc de notas que funciona en el navegador.
+🔗 → github.com/Speedtige/NotePad-VIP-Web
+📥 → https://mega.nz/file/SoEWjQAD#eAHkFwS-mk1BfveKJxE_yBwpl7P1By2G3f6z_iP5vcQ
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

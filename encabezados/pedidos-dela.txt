@@ -1,0 +1,52 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 PEDIDOS DEL DÍA - SISTEMA DE GESTIÓN WEB
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: Cristian M. Veliz Cano
+Versión: Web V-01.2 (Responsive)
+Fecha de Inicio: 19/02/2026
+Contacto: cristianvel2015mvc@gmail.com, 
+GitHub: https://github.com/Speedtige
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+----------------------------------------------------------------------------
+
+DESCRIPCIÓN DEL SOFTWARE:
+
+Esta aplicación web es un sistema de gestión de pedidos diario, ligero y
+autónomo. Está diseñada para registrar, consultar, editar y eliminar pedidos
+de forma organizada por fechas, utilizando el almacenamiento local del
+navegador (localStorage) para garantizar la privacidad y el funcionamiento
+sin necesidad de un servidor o base de datos externa.
+
+CARACTERÍSTICAS PRINCIPALES:
+
+- Gestión Completa de Pedidos: Permite añadir, editar y eliminar pedidos.
+- Organización por Fecha: Cada pedido se asocia a una fecha específica.
+- Consulta Rápida: Filtra y muestra los registros de cualquier día.
+- Interfaz Moderna: Diseño limpio con modo día/noche para mayor comodidad.
+- Totalmente Responsive: Se adapta a escritorios, tablets y móviles.
+- Almacenamiento Local: Los datos se guardan en el navegador del usuario.
+- Sin Dependencias Externas: Funciona únicamente con HTML, CSS y JavaScript.
+
+TECNOLOGÍAS UTILIZADAS:
+
+- Frontend: HTML5, CSS3 (con Media Queries para responsividad), JavaScript (ES6+).
+- Almacenamiento: localStorage del navegador.
+- Despliegue: Adecuado para plataformas estáticas como GitHub Pages.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → PEDIDOS DEL D-A · 🔒 Modo Ético-Edition
+🎯 → Gestor de pedidos de uso personal.
+🔗 → github.com/Speedtige/PEDIDOS-DEL-D-A
+📥 → https://speedtige.github.io/PEDIDOS-DEL-D-A/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

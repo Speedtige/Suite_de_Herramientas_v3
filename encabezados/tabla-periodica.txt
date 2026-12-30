@@ -1,0 +1,48 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Tabla Periódica Visual
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Remake especializado para Electronica por: 👉 Cristian M. Veliz Cano
+Versión: 1.0
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Tabla Periódica Visual?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Basado en: Periodic Table de LeMaster Tech [YOUTUBE-CHANEL]"
+Y de:  www.simbologia-electronica.com"
+Remake especializado para Electronica"
+----------------------------------------
+Componentes en base de datos: 112 elementos"
+Categorias: Puertas logicas, Resistencias,"
+Mosfets, Diodos, Transistores, etc."
+----------------------------------------
+",
+[+] Licencia: MIT License",
+Copyright (c) 2026 Cristian M. Veliz Cano"
+----------------------------------------
+[T] Atajos principales:"
+  F1 / I  ->  Esta informacion"
+  K       ->  Atajos de teclado"
+  G       ->  Zoom de imagen"
+  P       ->  Copiar al portapapeles"
+  ESC     ->  Salir"
+
+Soft: Electric Table
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Tabla Periódica Visual · 🔒 Modo Ético-Edition
+🎯 → Tabla periódica interactiva de los elementos.
+🔗 → github.com/Speedtige/PythonPeriodic-Tabla_Visual_Electica
+📥 → https://mega.nz/file/PoFUESTR#2m0HjUEdl6_zN_FYYTSKQi5-TImOcZqIiaN2ibw5R20
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

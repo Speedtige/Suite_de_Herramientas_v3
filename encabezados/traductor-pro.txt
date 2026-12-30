@@ -1,0 +1,53 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+              📦 Traductor Pro
+          🔒 Modo Ético-Edition
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Desarrollado por: 👉 Cristian M. Veliz Cano
+Versión: 3
+Lenguaje: Python 3.8+
+Interfaz: PyQt5
+Licencia: MIT
+Tipo: Open-Source · Herramienta de escritorio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            ⚙️ ¿QUÉ ES Traductor Pro?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Traductor de Idiomas Profesional
+Este soft ha sido desarrollado como una Herramienta de Traducción de Idiomas, potente, rápida y 
+fiable, pensada para el uso profesional y personal en el día a día.
+
+Su principal objetivo es eliminar las barreras del idioma de una manera sencilla y eficiente, ya 
+sea que necesites traducir un documento para el trabajo, entender un texto para tus estudios, o 
+simplemente comunicarte con alguien que habla otro idioma.
+
+Con este Soft, podremos:
+
+Traducir Texto Completo: Podremos pegar y traducir bloques de texto largos o frases cortas al 
+instante, sin complicaciones.  Traducir entre Cientos de Idiomas: Podremos trabajar con una 
+lista amplia de idiomas, desde los más comunes como inglés, español o chino, hasta otros menos 
+habituales, cubriendo casi cualquier necesidad de traducción.  Interfaz Rápida y Sin 
+Interrupciones: El soft está diseñado para que la traducción se realice en segundo plano, 
+permitiéndote seguir trabajando o usando otras aplicaciones mientras el proceso se completa, sin 
+que el programa se bloquee.  Guardar y Compartir Traducciones: Una vez obtenida la traducción, 
+podremos exportarla fácilmente a un archivo de Texto Plano (.TXT) o a un PDF para guardarlo, 
+enviarlo por correo o imprimirlo.  Personalización a tu Gusto: Podremos cambiar el tipo y el 
+tamaño de la letra para que la lectura del texto sea más cómoda, adaptándose a tus preferencias 
+visuales.  Motor de Traducción Estable: A diferencia de otras herramientas que fallan 
+constantemente, este soft utiliza un motor de traducción robusto y probado, asegurando que 
+funcione cuando más lo necesites.  En resumen, es una solución completa y moderna para la 
+traducción, ideal para profesionales, estudiantes, viajeros o cualquiera que necesite una 
+herramienta de idiomas que simplemente funcione y funcione bien.-
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        © 2026 Cristian M. Veliz Cano
+             Open-Source • MIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 → Traductor Pro · 🔒 Modo Ético-Edition
+🎯 → Traductor de escritorio con varios idiomas.
+🔗 → github.com/Speedtige/Traductor_Pro_3
+📥 → https://mega.nz/file/Sll0UBQR#usyQR4WrXiEnd5Qo4-DSemaKihUFmfGH1QXjDGnkNBM
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
